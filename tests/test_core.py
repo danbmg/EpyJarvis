@@ -288,6 +288,15 @@ class ToolTest(unittest.TestCase):
         with self.assertRaises(ValueError):
             tool.clean_args({"command": "rewind"})
 
+    def test_enum_value_inside_a_longer_text(self):  # « next_track », « passe à la suivante »
+        tool = Tool("m", "média", lambda command: Result(True, command), {
+            "command": Param("action", enum=["pause", "play", "next"], aliases={"suivante": "next"})})
+        for said in ("next_track", "Passe à la suivante", "skip to next"):
+            self.assertEqual(tool.clean_args({"command": said}), {"command": "next"}, said)
+        for said in ("pause puis next", "rewind_track"):  # deux valeurs, ou aucune : refusé
+            with self.assertRaises(ValueError):
+                tool.clean_args({"command": said})
+
     def test_wait_is_capped(self):
         with mock.patch("jarvis.tools.desktop.time.sleep") as sleep:
             self.assertTrue(wait(600).ok)
@@ -429,6 +438,37 @@ class AgentTest(unittest.TestCase):
         self.assertEqual(self.done, [])
         self.assertIn("Outil inconnu", results[0])
         self.assertIn("Arguments invalides", results[1])
+
+    def test_refused_arguments_are_logged(self):
+        with self.assertLogs("jarvis.agent", "INFO") as logs:
+            self.agent([call("act", quoi="suivante")], "Raté.").handle("x")
+        self.assertTrue(any('reçu : {"quoi": "suivante"}' in line for line in logs.output), logs.output)
+        self.assertIn('Reçu : {"quoi": "suivante"}', self.llm.sent[1][-1]["content"])  # le modèle voit son erreur
+
+    def test_failed_step_is_redone_not_announced(self):  # pause ✓, suivante refusée, « j'ai passé à la suivante »
+        agent = self.agent([call("act", what="pause"), call("act", quoi="suivante")],
+                           "J'ai mis pause et passé à la suivante.", [call("act", what="suivante")], "OK")
+        self.assertEqual(agent.handle("pause puis suivante").text, "Fait : pause Fait : suivante")
+        self.assertIn("Une étape a échoué et n'a rien fait : act (arguments invalides)", self.llm.sent[2][-1]["content"])
+        self.assertEqual(self.done, [("act", "pause"), ("act", "suivante")])
+
+    def test_failed_step_still_hidden_is_said(self):
+        agent = self.agent([call("act", what="pause"), call("act", quoi="suivante")], "OK", "Voilà, c'est fait !")
+        self.assertEqual(agent.handle("pause puis suivante").text,
+                         "Fait : pause Mais une étape a échoué : act (arguments invalides).")
+        agent = self.agent([call("act", quoi="suivante"), call("act", what="pause")], "OK", "OK")  # même lot : pas rattrapé
+        self.assertEqual(agent.handle("x").text, "Fait : pause Mais une étape a échoué : act (arguments invalides).")
+        agent = self.agent([call("look"), call("format_disk")], "Il fait beau.", "Il fait beau.")  # après une lecture
+        self.assertEqual(agent.handle("x").text, "Il fait beau. Mais une étape a échoué : format_disk (outil inconnu).")
+
+    def test_failure_owned_up_or_worked_around_is_kept(self):
+        text = "J'ai mis pause, mais je n'ai pas pu passer à la suivante."
+        self.assertEqual(self.agent([call("act", what="pause"), call("act")], text).handle("x").text, text)
+        self.assertEqual(len(self.llm.sent), 2)  # sans relance
+        reply = self.agent([call("format_disk")], [call("act", what="B")], "Voilà, c'est fait.").handle("x")
+        self.assertEqual((reply.text, len(self.llm.sent)), ("Voilà, c'est fait.", 3))  # autre outil, qui a marché
+        text = "Quel morceau veux-tu ?"
+        self.assertEqual(self.agent([call("act")], text).handle("x").text, text)
 
     def test_confirmation_yes(self):
         agent = self.agent([call("send", text="coucou")], "OK")
@@ -822,6 +862,18 @@ class WebTest(unittest.TestCase):
             self.assertTrue(web.twitch_watch("Skyy Art").ok)
             self.assertFalse(web.twitch_watch("!!!").ok)
         open_.assert_called_once_with("https://www.twitch.tv/skyyart")
+
+    def test_web_search_reads_results(self):  # DuckDuckGo écrit plusieurs classes : « links_main links_deep result__body »
+        page = ('<div class="result results_links results_links_deep web-result ">'
+                '<div class="links_main links_deep result__body"><h2 class="result__title">'
+                '<a rel="nofollow" class="result__a" href="//duckduckgo.com/l/?uddg=https%3A%2F%2Fmeteo.fr%2Fnice&amp;rut=x">'
+                'Météo <b>Nice</b></a></h2><a class="result__snippet" href="#">Demain : 15&nbsp;°C, soleil.</a></div></div>')
+        with mock.patch.object(web, "fetch", return_value=page):
+            result = web.web_search("météo nice demain")
+        self.assertEqual(result.message, "Résultats pour « météo nice demain » :\n"
+                                         "- Météo Nice (https://meteo.fr/nice)\n  Demain : 15\xa0°C, soleil.")
+        with mock.patch.object(web, "fetch", return_value="<html>rien</html>"):
+            self.assertIn("Aucun résultat", web.web_search("zzz").message)
 
 
 class SteamTest(unittest.TestCase):

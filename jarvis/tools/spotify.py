@@ -179,7 +179,17 @@ class SpotifyClient:
         try:
             with urllib.request.urlopen(req, timeout=15) as resp:
                 raw = resp.read()
-                return json.loads(raw) if raw else {}
+            if not raw.strip():
+                return {}
+            try:
+                return json.loads(raw)
+            except ValueError:
+                # PUT /me/player/pause répond parfois par un texte qui n'est pas du JSON : la commande a
+                # pourtant réussi. Une lecture (GET) illisible, elle, ne doit pas passer pour « rien ».
+                if method == "GET":
+                    raise SpotifyError("Réponse illisible de Spotify pour {}.".format(path)) from None
+                log.debug("Réponse non JSON ignorée pour %s %s : %r", method, path, raw[:80])
+                return {}
         except urllib.error.HTTPError as exc:
             if exc.code == 401 and retry:  # jeton expiré plus tôt que prévu
                 self._token["expires_at"] = 0
@@ -349,10 +359,16 @@ def _is_playing(state: dict, body: dict | None, expected: str = "") -> bool:
         return False
     if not body:
         return True
+    item = state.get("item") or {}
     if "context_uri" in body:  # comparé par identifiant : « spotify:playlist:x » ou « spotify:user:u:playlist:x »
         wanted = body["context_uri"].rsplit(":", 1)[-1]
-        return ((state.get("context") or {}).get("uri") or "").rsplit(":", 1)[-1] == wanted
-    item = state.get("item") or {}
+        context = (state.get("context") or {}).get("uri") or ""
+        if context:
+            return context.rsplit(":", 1)[-1] == wanted
+        # Pour un artiste (parfois un album), Spotify renvoie « context: null » : le titre en cours en vient-il ?
+        sources = [a.get("uri") or "" for a in item.get("artists") or []]
+        sources.append((item.get("album") or {}).get("uri") or "")
+        return any(uri and uri.rsplit(":", 1)[-1] == wanted for uri in sources)
     uris = {item.get("uri"), (item.get("linked_from") or {}).get("uri")}  # titre remplacé selon le pays
     return bool(uris & set(body.get("uris", []))) or bool(expected and norm(item.get("name", "")) == norm(expected))
 
