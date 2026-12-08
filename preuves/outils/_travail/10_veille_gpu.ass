@@ -1,0 +1,25 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 2580
+PlayResY: 1080
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Segoe UI,40,&H00FFFFFF,&H00FFFFFF,&HB0170E0A,&HB0170E0A,1,0,0,0,100,100,0,0,3,14,0,7,24,24,22,1
+Style: User,Segoe UI,36,&H00FFD400,&H00FFFFFF,&HC0000000,&HC0000000,1,0,0,0,100,100,0,0,3,12,0,1,28,900,150,1
+Style: Jarvis,Segoe UI,34,&H00F0E6E0,&H00FFFFFF,&HC0000000,&HC0000000,0,0,0,0,100,100,0,0,3,12,0,1,28,900,40,1
+Style: Check,Segoe UI,30,&H0088FF00,&H00FFFFFF,&HC0000000,&HC0000000,1,0,0,0,100,100,0,0,3,10,0,7,28,900,120,1
+Style: Note,Segoe UI,30,&H0000AAFF,&H00FFFFFF,&HC0000000,&HC0000000,1,0,0,0,100,100,0,0,3,12,0,4,28,900,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:29.72,Title,,0,0,0,,10 · Veille : mémoire graphique libérée, puis réveil
+Dialogue: 1,0:00:00.94,0:00:06.20,User,,0,0,0,,VOUS (voix) : Ok Jarvis, mets-toi en veille.\N{\fs28\c&HC8C8C8&}Whisper a entendu : « mets-toi en veille. »
+Dialogue: 1,0:00:11.85,0:00:17.79,User,,0,0,0,,VOUS (voix) : Ok Jarvis, c'est quoi la capitale du Canada ?\N{\fs28\c&HC8C8C8&}Whisper a entendu : « c'est quoi la capitale du Canada ? »
+Dialogue: 1,0:00:00.00,0:00:00.00,Jarvis,,0,0,0,,JARVIS : La capitale de l'Australie est Canberra.
+Dialogue: 1,0:00:04.71,0:00:07.25,Jarvis,,0,0,0,,JARVIS : Je me mets en veille.
+Dialogue: 1,0:00:21.60,0:00:24.98,Jarvis,,0,0,0,,JARVIS : La capitale du Canada est Ottawa.
+Dialogue: 2,0:00:00.91,0:00:29.72,Check,,0,0,120,,✔ Mémoire graphique utilisée : 11.9 Go (Qwen3 8B + Whisper chargés)
+Dialogue: 2,0:00:11.81,0:00:29.72,Check,,0,0,164,,✔ En veille : 11.9 Go → 4.8 Go (7.1 Go libérés)
+Dialogue: 2,0:00:26.52,0:00:29.72,Check,,0,0,208,,✔ Réveil : réponse en 5.3 s (modèle rechargé), 12.0 Go utilisés

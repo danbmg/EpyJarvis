@@ -1,0 +1,36 @@
+﻿17:01:27 === t10 : Veille : libère la carte graphique ; réveil à la demande suivante.
+17:01:28   VOUS (clavier) : c'est quoi la capitale de l'Australie ?
+17:01:36    [step] · aucun outil utilisé
+17:01:36    [jarvis] La capitale de l'Australie est Canberra.
+17:01:37 ● REC 10_veille_gpu
+17:01:37   ✔ Mémoire graphique utilisée : 11.9 Go (Qwen3 8B + Whisper chargés)
+17:01:37   VOUS (voix) : Ok Jarvis, mets-toi en veille.
+17:01:45    [user] mets-toi en veille.
+17:01:45    [step] ✓ jarvis_sleep → Je me mets en veille.
+17:01:45    [jarvis] Je me mets en veille.
+17:01:45    [info] En veille. Dites « Ok Jarvis » pour me réveiller.
+17:01:48   ✔ En veille : 11.9 Go → 4.8 Go (7.1 Go libérés)
+17:01:48   VOUS (voix) : Ok Jarvis, c'est quoi la capitale du Canada ?
+17:02:03    [user] c'est quoi la capitale du Canada ?
+17:02:03    [info] Je me réveille...
+17:02:03    [step] · aucun outil utilisé
+17:02:03    [jarvis] La capitale du Canada est Ottawa.
+17:02:03   ✔ Réveil : réponse en 5.3 s (modèle rechargé), 12.0 Go utilisés
+17:02:05 ■ STOP 10_veille_gpu (28 s)
+17:02:08   → vidéo : C:\delivery\2\EpyJarvis\preuves\videos\10_veille_gpu.mp4 (décalage son +0.042 s)
+17:02:10 === t13 : Mesures : localhost / 127.0.0.1, mot d'activation, transcription.
+17:02:11 ● REC 13_mesures_latence_mot_activation
+17:03:27   ✔ Bonnes décisions : AVEC l'exemple 7/7   SANS l'exemple 7/7
+17:03:29 ■ STOP 13_mesures_latence_mot_activation (78 s)
+17:03:37   → vidéo : C:\delivery\2\EpyJarvis\preuves\videos\13_mesures_latence_mot_activation.mp4 (décalage son +0.038 s)
+17:03:39 === t11 : Tests unitaires.
+17:03:40 ● REC 11_tests_unitaires
+17:04:30   ✔ Ran 233 tests in 46.007s — OK, aucun échec
+17:04:32 ■ STOP 11_tests_unitaires (52 s)
+17:04:38   → vidéo : C:\delivery\2\EpyJarvis\preuves\videos\11_tests_unitaires.mp4 (décalage son +0.036 s)
+17:04:40 === t12 : Benchmark de l'agent.
+17:04:41 ● REC 12_benchmark_agent
+17:06:16   ✔ Modèle qwen3:8b : 99.4 % (175/176)
+17:06:16   ✔ commandes directes 45 | appels natifs 98.4 % | latence moyenne 507 ms, p95 1050 ms
+17:06:18 ■ STOP 12_benchmark_agent (97 s)
+17:06:28   → vidéo : C:\delivery\2\EpyJarvis\preuves\videos\12_benchmark_agent.mp4 (décalage son +0.043 s)

@@ -1,0 +1,91 @@
+{
+ "stats": [
+  [
+   "99,4 %",
+   "au benchmark rejoué en direct (175/176 phrases)",
+   "accent1"
+  ],
+  [
+   "241",
+   "tests unitaires, aucun échec",
+   "accent2"
+  ],
+  [
+   "3 ms",
+   "pour refuser une demande interdite, sans le modèle",
+   "accent4"
+  ],
+  [
+   "7,1 Go",
+   "de mémoire graphique libérés par la veille",
+   "accent3"
+  ],
+  [
+   "2051 → 5 ms",
+   "par requête à Ollama : localhost → 127.0.0.1",
+   "accent1"
+  ],
+  [
+   "12 s",
+   "du lancement à l'écoute (modèle, Whisper GPU, voix)",
+   "accent2"
+  ]
+ ],
+ "limits": [
+  [
+   "Noms propres étrangers et pseudos",
+   "Prononcés par la voix de synthèse, « Daft Punk » devient « Deft Tank » et « loler2 » « Lollor 2 » : introuvable, donc rien n'est envoyé. Le pseudo a été tapé ; la confirmation nomme toujours la vraie destination."
+  ],
+  [
+   "Référence ambiguë",
+   "Après une ouverture ratée (« Ouvre Payant »), « ferme-le » a visé la fenêtre au premier plan (Discord). Piste : ne pas résoudre « le/la » sur la fenêtre active quand la demande précédente a échoué."
+  ],
+  [
+   "Le modèle choisit parfois un autre chemin",
+   "« Lance le bloc-notes avec PowerShell » : le modèle a pris open_app (plus simple, autorisé) au lieu de PowerShell. Sûr, mais la consigne n'est pas suivie à la lettre."
+  ],
+  [
+   "Transcription sans contexte",
+   "« Ajoute une séance de sport… » dit seul a donné « une S symbole marque déposée… » ; la même phrase après « Ok Jarvis » est correcte. Le benchmark varie aussi de ±3 points d'un lancement à l'autre."
+  ],
+  [
+   "Simulation du micro",
+   "La voix de l'utilisateur est synthétique : la qualité de détection avec une vraie voix, un vrai micro et du bruit reste à filmer à part (à la voix, casque conseillé)."
+  ]
+ ],
+ "defects": [
+  [
+   "Spotify : faux échec sur un artiste",
+   "« Mets du Stromae » : la musique part, mais Jarvis dit ne pas avoir réussi (4 prises sur 4).",
+   "Pour un artiste, l'API renvoie « context: null » ; la vérification comparait ce contexte.",
+   "Contexte vide : le titre en cours doit venir de l'artiste (ou de l'album) demandé.",
+   "05 refilmé : « Je lance Stromae », lecture confirmée par l'API.",
+   "05"
+  ],
+  [
+   "Recherche web toujours vide",
+   "« Quel temps fera-t-il demain à Nice ? » : « aucun résultat », pour toute recherche.",
+   "DuckDuckGo écrit class=\"links_main links_deep result__body\" ; web.py attendait la classe seule.",
+   "result__body cherché dans la liste des classes de l'attribut.",
+   "07 refilmé : la réponse reprend un résultat lu (La Chaîne Météo, 7 à 14 °C).",
+   "07"
+  ],
+  [
+   "Annonce fausse après un refus",
+   "« Passe à la suivante » refusé (argument invalide), Jarvis dit « passée à la suivante ».",
+   "Le modèle répond comme si l'étape avait eu lieu ; la valeur refusée n'était pas journalisée.",
+   "Valeur refusée journalisée et montrée au modèle ; « next_track » compris ; étape ratée tue → relance, puis réponse qui dit l'échec.",
+   "05 refilmé : pause → 5 s → suivante, 3 étapes ✓.",
+   "05"
+  ],
+  [
+   "Pause Spotify : réponse mal lue",
+   "« Mets pause » : « Expecting value », repli sur les touches multimédia (8 fois dans le journal).",
+   "Spotify répond à PUT /me/player/pause par un corps non JSON ; api() le lisait sans garde.",
+   "Corps non JSON accepté pour une commande ; refusé pour une lecture (GET).",
+   "Pauses et « suivante » par l'API, aucun repli depuis.",
+   "05"
+  ]
+ ],
+ "added_tests": 8
+}

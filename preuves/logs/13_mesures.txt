@@ -1,0 +1,45 @@
+PS C:\delivery\2\EpyJarvis> python C:\delivery\2\EpyJarvis\preuves\outils\mesures.py
+
+▶ 1. Ollama : « localhost » contre « 127.0.0.1 » (10 requêtes chacun, GET /api/version)
+   localhost  moyenne  2050.6 ms   min  2036.4 ms   max  2075.0 ms
+   127.0.0.1  moyenne     4.8 ms   min     0.5 ms   max    15.4 ms
+   → Jarvis utilise 127.0.0.1 (config.yaml) : sous Windows, « localhost » essaie d'abord l'IPv6,
+     où Ollama n'écoute pas.
+
+▶ Chargement de Whisper large-v3-turbo sur la carte graphique...
+   chargé en 2.4 s
+
+▶ 2. Mot d'activation : premier jet de Whisper (faisceau 1) AVEC et SANS la phrase d'exemple « Ok Jarvis. »
+   « Ok Jarvis. »                       attendu RÉVEIL   
+      avec exemple : « Ok Jarvis. »                           ✓ réveil (185 ms)
+      sans exemple : « Ok Jarvie. »                           ✓ réveil (179 ms)
+   « Ok Jarvis, lance Spotify. »        attendu RÉVEIL   
+      avec exemple : « Ok Jarvis, lance Spotify. »            ✓ réveil (190 ms)
+      sans exemple : « Ok Jarvie, lance Spotify. »            ✓ réveil (186 ms)
+   « Okay Jarvis, quelle heure est-il ? » attendu RÉVEIL   
+      avec exemple : « Ok Jarvis, quelle heure est-il ? »     ✓ réveil (196 ms)
+      sans exemple : « Ok Jarvie, quelle heure est-il ? »     ✓ réveil (193 ms)
+   « Ok, j'ai vu. »                     attendu rien     
+      avec exemple : « Ok, j'ai vu. »                         ✓ rien (186 ms)
+      sans exemple : « Ok, j'ai vu. »                         ✓ rien (187 ms)
+   « Ok, d'accord. »                    attendu rien     
+      avec exemple : « Ok, d'accord. »                        ✓ rien (187 ms)
+      sans exemple : « Ok, d'accord. »                        ✓ rien (180 ms)
+   « Oh, c'est joli ! »                 attendu rien     
+      avec exemple : « Oh, c'est joli ! »                     ✓ rien (189 ms)
+      sans exemple : « Oh, c'est joli ! »                     ✓ rien (193 ms)
+   « Tu as vu le film avec Jarvis ? »   attendu rien     
+      avec exemple : « Tu as vu le film avec Jarvis. »        ✓ rien (190 ms)
+      sans exemple : « Tu as vu le film avec Jarvie ? »       ✓ rien (191 ms)
+
+   Bonnes décisions : AVEC l'exemple 7/7   SANS l'exemple 7/7
+
+▶ 3. Commandes complètes (faisceau 5, vocabulaire de config.yaml)
+   dit : « Mets pause, attends 5 secondes et passe à la suivante. » entendu : « Mets pause, attends 5 secondes et passe à la suivante. » 288 ms
+   dit : « Mon code wifi est 4821. »                             entendu : « Mon code Wi-Fi est 4821. »                            227 ms
+   dit : « Ajoute une séance de sport vendredi à 18 heures. »    entendu : « Ajoute une S symbole marque déposée Hans de Sport vendredi à 18h. » 277 ms
+   dit : « Lance Counter Strike 2. »                             entendu : « Lance Counter Strike 2 »                              214 ms
+
+✓ Mesures terminées
+
+[terminé en 72.2 s, code de sortie 0]

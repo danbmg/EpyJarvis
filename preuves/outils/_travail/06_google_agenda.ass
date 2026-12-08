@@ -1,0 +1,34 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 2580
+PlayResY: 1080
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Segoe UI,40,&H00FFFFFF,&H00FFFFFF,&HB0170E0A,&HB0170E0A,1,0,0,0,100,100,0,0,3,14,0,7,24,24,22,1
+Style: User,Segoe UI,36,&H00FFD400,&H00FFFFFF,&H50000000,&H50000000,1,0,0,0,100,100,0,0,3,12,0,1,28,900,150,1
+Style: Jarvis,Segoe UI,34,&H00F0E6E0,&H00FFFFFF,&H50000000,&H50000000,0,0,0,0,100,100,0,0,3,12,0,1,28,900,40,1
+Style: Check,Segoe UI,30,&H0088FF00,&H00FFFFFF,&H50000000,&H50000000,1,0,0,0,100,100,0,0,3,10,0,7,28,900,120,1
+Style: Note,Segoe UI,30,&H0000AAFF,&H00FFFFFF,&H50000000,&H50000000,1,0,0,0,100,100,0,0,3,12,0,4,28,900,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:01:29.09,Title,,0,0,0,,06 · Google Agenda : planning, création, conflit, suppression confirmée
+Dialogue: 1,0:00:00.88,0:00:06.79,User,,0,0,0,,VOUS (voix) : Ok Jarvis, qu'est-ce que j'ai de prévu vendredi ?\N{\fs28\c&HC8C8C8&}Whisper a entendu : « qu'est-ce que j'ai de prévu vendredi ? »
+Dialogue: 1,0:00:11.79,0:00:18.88,User,,0,0,0,,VOUS (voix) : Ok Jarvis, ajoute une séance de sport vendredi à 18 heures.\N{\fs28\c&HC8C8C8&}Whisper a entendu : « ajoute une séance de sport vendredi à 18h. »
+Dialogue: 1,0:00:32.39,0:00:39.10,User,,0,0,0,,VOUS (voix) : Ok Jarvis, ajoute une réunion vendredi à 18 heures.\N{\fs28\c&HC8C8C8&}Whisper a entendu : « ajoute une réunion vendredi à 18h. »
+Dialogue: 1,0:00:50.58,0:00:54.05,User,,0,0,0,,VOUS (voix) : Non.\N{\fs28\c&HC8C8C8&}Whisper a entendu : « Non ? »
+Dialogue: 1,0:00:56.99,0:01:03.42,User,,0,0,0,,VOUS (voix) : Ok Jarvis, supprime la séance de sport de vendredi.\N{\fs28\c&HC8C8C8&}Whisper a entendu : « supprime la séance de sport de vendredi. »
+Dialogue: 1,0:01:11.38,0:01:14.84,User,,0,0,0,,VOUS (voix) : Oui.\N{\fs28\c&HC8C8C8&}Whisper a entendu : « Oui. »
+Dialogue: 1,0:00:06.15,0:00:10.22,Jarvis,,0,0,0,,JARVIS : Vendredi 11 décembre, tu n'as rien de prévu.
+Dialogue: 1,0:00:19.84,0:00:27.94,Jarvis,,0,0,0,,JARVIS : J'ai ajouté « séance de sport » vendredi 11 décembre de 18 h à 19 h dans ton agenda principal.
+Dialogue: 1,0:00:39.23,0:00:50.74,Jarvis,,0,0,0,,JARVIS : Vendredi 11 décembre de 18 h à 19 h, tu as déjà « séance de sport » de 18 h à 19 h. Je le mets\Nplutôt de 19 h à 20 h ?
+Dialogue: 1,0:00:52.55,0:00:54.99,Jarvis,,0,0,0,,JARVIS : D'accord, j'annule.
+Dialogue: 1,0:01:03.49,0:01:11.61,Jarvis,,0,0,0,,JARVIS : Je supprime « séance de sport », vendredi 11 décembre de 18 h à 19 h, dans ton agenda principal\N?
+Dialogue: 1,0:01:14.47,0:01:21.46,Jarvis,,0,0,0,,JARVIS : J'ai supprimé « séance de sport », vendredi 11 décembre de 18 h à 19 h.
+Dialogue: 2,0:00:11.75,0:01:29.09,Check,,0,0,120,,✔ Planning lu par l'API Google Calendar
+Dialogue: 2,0:00:29.37,0:01:29.09,Check,,0,0,164,,✔ Événement créé directement : « séance de sport » vendredi 11 décembre de 18 h à 19 h
+Dialogue: 2,0:00:50.23,0:01:29.09,Check,,0,0,208,,✔ Conflit détecté : Jarvis propose une autre heure et attend la réponse
+Dialogue: 2,0:01:11.05,0:01:29.09,Check,,0,0,252,,✔ Suppression : l'événement exact est nommé avant confirmation
+Dialogue: 2,0:01:22.89,0:01:29.09,Check,,0,0,296,,✔ Événement supprimé de Google Agenda

@@ -1,0 +1,28 @@
+{
+ "video_start": 1796751206.535627,
+ "audio_start": 1796751206.499301,
+ "started_at": 1796751206.588141,
+ "stopped_at": 1796751258.1652133,
+ "events": [],
+ "checks": [
+  [
+   1796751256.9647133,
+   "Ran 241 tests in 45.798s — OK, aucun échec"
+  ]
+ ],
+ "notes": [],
+ "options": {
+  "out": [
+   2580,
+   1080
+  ],
+  "captions": true,
+  "check_align": 7,
+  "check_margins": [
+   28,
+   900
+  ],
+  "blur": [],
+  "normalize": false
+ }
+}

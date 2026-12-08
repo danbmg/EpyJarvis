@@ -1,0 +1,25 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 2580
+PlayResY: 1080
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Segoe UI,40,&H00FFFFFF,&H00FFFFFF,&HB0170E0A,&HB0170E0A,1,0,0,0,100,100,0,0,3,14,0,7,24,24,22,1
+Style: User,Segoe UI,36,&H00FFD400,&H00FFFFFF,&HC0000000,&HC0000000,1,0,0,0,100,100,0,0,3,12,0,1,28,900,150,1
+Style: Jarvis,Segoe UI,34,&H00F0E6E0,&H00FFFFFF,&HC0000000,&HC0000000,0,0,0,0,100,100,0,0,3,12,0,1,28,900,40,1
+Style: Check,Segoe UI,30,&H0088FF00,&H00FFFFFF,&HC0000000,&HC0000000,1,0,0,0,100,100,0,0,3,10,0,7,28,900,120,1
+Style: Note,Segoe UI,30,&H0000AAFF,&H00FFFFFF,&HC0000000,&HC0000000,1,0,0,0,100,100,0,0,3,12,0,4,28,900,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:45.83,Title,,0,0,0,,09 · Rappel vocal : « rappelle-moi dans 30 secondes de sortir le linge »
+Dialogue: 1,0:00:00.87,0:00:07.91,User,,0,0,0,,VOUS (voix) : Ok Jarvis, rappelle-moi dans 30 secondes de sortir le linge.\N{\fs28\c&HC8C8C8&}Whisper a entendu : « rappelle-moi dans 30 secondes de sortir le linge. »
+Dialogue: 1,0:00:17.90,0:00:23.00,User,,0,0,0,,VOUS (voix) : Ok Jarvis, quelle heure est-il ?\N{\fs28\c&HC8C8C8&}Whisper a entendu : « quelle heure est-il ? »
+Dialogue: 1,0:00:08.11,0:00:12.83,Jarvis,,0,0,0,,JARVIS : C'est réglé : je te rappelle « sortir le linge » dans 30 secondes.
+Dialogue: 1,0:00:21.51,0:00:24.37,Jarvis,,0,0,0,,JARVIS : Il est 17 h 00.
+Dialogue: 1,0:00:37.45,0:00:40.43,Jarvis,,0,0,0,,JARVIS : Rappel : sortir le linge.
+Dialogue: 2,0:00:13.87,0:00:45.83,Check,,0,0,120,,✔ Minuteur créé (outil set_timer)
+Dialogue: 2,0:00:25.31,0:00:45.83,Check,,0,0,164,,✔ Heure donnée en 3 ms (commande directe)
+Dialogue: 2,0:00:37.63,0:00:45.83,Check,,0,0,208,,✔ Rappel dit à voix haute 37 s après la demande

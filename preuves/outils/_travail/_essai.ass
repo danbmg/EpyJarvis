@@ -1,0 +1,20 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 2580
+PlayResY: 1080
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Segoe UI,40,&H00FFFFFF,&H00FFFFFF,&HB0170E0A,&HB0170E0A,1,0,0,0,100,100,0,0,3,14,0,7,24,24,22,1
+Style: User,Segoe UI,36,&H00FFD400,&H00FFFFFF,&HC0000000,&HC0000000,1,0,0,0,100,100,0,0,3,12,0,1,28,900,150,1
+Style: Jarvis,Segoe UI,34,&H00F0E6E0,&H00FFFFFF,&HC0000000,&HC0000000,0,0,0,0,100,100,0,0,3,12,0,1,28,900,40,1
+Style: Check,Segoe UI,30,&H0088FF00,&H00FFFFFF,&HC0000000,&HC0000000,1,0,0,0,100,100,0,0,3,10,0,7,28,900,120,1
+Style: Note,Segoe UI,30,&H0000AAFF,&H00FFFFFF,&HC0000000,&HC0000000,1,0,0,0,100,100,0,0,3,12,0,4,28,900,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:11.22,Title,,0,0,0,,Essai : synchro et sous-titres
+Dialogue: 1,0:00:00.87,0:00:05.94,User,,0,0,0,,VOUS (voix) : Ok Jarvis, quelle heure est-il ?\N{\fs28\c&HC8C8C8&}Whisper a entendu : « quelle heure est-il ? »
+Dialogue: 1,0:00:04.44,0:00:07.00,Jarvis,,0,0,0,,JARVIS : Il est 16 h 37.
+Dialogue: 2,0:00:08.02,0:00:11.22,Check,,0,0,120,,✔ Réponse reçue

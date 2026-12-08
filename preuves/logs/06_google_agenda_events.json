@@ -1,0 +1,423 @@
+{
+ "video_start": 1796747222.286897,
+ "audio_start": 1796747222.2531834,
+ "started_at": 1796747222.338455,
+ "stopped_at": 1796747309.3782136,
+ "events": [
+  {
+   "t": 1796747223.1621156,
+   "kind": "inject",
+   "data": {
+    "wav": "ok_jarvis_qu_est_ce_que_j_ai_de_pr_vu_ve_b4ebbf0cb5.wav",
+    "duration": 3.67
+   }
+  },
+  {
+   "t": 1796747225.6108246,
+   "kind": "state",
+   "data": "listening"
+  },
+  {
+   "t": 1796747227.5731525,
+   "kind": "user",
+   "data": "qu'est-ce que j'ai de prévu vendredi ?"
+  },
+  {
+   "t": 1796747227.5741496,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796747227.5761495,
+   "kind": "call",
+   "data": {
+    "name": "agenda",
+    "arguments": "(privé)"
+   }
+  },
+  {
+   "t": 1796747228.4313426,
+   "kind": "step",
+   "data": "✓ agenda → Vendredi 11 décembre, tu n'as rien de prévu."
+  },
+  {
+   "t": 1796747228.4323428,
+   "kind": "jarvis",
+   "data": "Vendredi 11 décembre, tu n'as rien de prévu."
+  },
+  {
+   "t": 1796747228.4323428,
+   "kind": "state",
+   "data": "speaking"
+  },
+  {
+   "t": 1796747228.4323428,
+   "kind": "speak_start",
+   "data": "Vendredi 11 décembre, tu n'as rien de prévu."
+  },
+  {
+   "t": 1796747231.9039981,
+   "kind": "speak_end",
+   "data": null
+  },
+  {
+   "t": 1796747231.9055011,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796747231.9055011,
+   "kind": "state",
+   "data": "idle"
+  },
+  {
+   "t": 1796747234.0782378,
+   "kind": "inject",
+   "data": {
+    "wav": "ok_jarvis_ajoute_une_s_ance_de_sport_ven_e62d759f67.wav",
+    "duration": 4.97
+   }
+  },
+  {
+   "t": 1796747236.7136362,
+   "kind": "state",
+   "data": "listening"
+  },
+  {
+   "t": 1796747239.6625676,
+   "kind": "user",
+   "data": "ajoute une séance de sport vendredi à 18h."
+  },
+  {
+   "t": 1796747239.6625676,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796747240.7503145,
+   "kind": "call",
+   "data": {
+    "name": "agenda",
+    "arguments": "(privé)"
+   }
+  },
+  {
+   "t": 1796747241.2795992,
+   "kind": "step",
+   "data": "✓ agenda → J'ai ajouté « séance de sport » vendredi 11 décembre de 18 h à 19 h dans ton agenda principal."
+  },
+  {
+   "t": 1796747242.1232693,
+   "kind": "jarvis",
+   "data": "J'ai ajouté « séance de sport » vendredi 11 décembre de 18 h à 19 h dans ton agenda principal."
+  },
+  {
+   "t": 1796747242.1237931,
+   "kind": "state",
+   "data": "speaking"
+  },
+  {
+   "t": 1796747242.1243157,
+   "kind": "speak_start",
+   "data": "J'ai ajouté « séance de sport » vendredi 11 décembre de 18 h à 19 h dans ton agenda principal."
+  },
+  {
+   "t": 1796747249.625695,
+   "kind": "speak_end",
+   "data": null
+  },
+  {
+   "t": 1796747249.6268058,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796747249.6268058,
+   "kind": "state",
+   "data": "idle"
+  },
+  {
+   "t": 1796747254.6779792,
+   "kind": "inject",
+   "data": {
+    "wav": "ok_jarvis_ajoute_une_r_union_vendredi_18_1cf821df07.wav",
+    "duration": 4.58
+   }
+  },
+  {
+   "t": 1796747257.124797,
+   "kind": "state",
+   "data": "listening"
+  },
+  {
+   "t": 1796747259.8839326,
+   "kind": "user",
+   "data": "ajoute une réunion vendredi à 18h."
+  },
+  {
+   "t": 1796747259.8849375,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796747261.146892,
+   "kind": "call",
+   "data": {
+    "name": "agenda",
+    "arguments": "(privé)"
+   }
+  },
+  {
+   "t": 1796747261.5175538,
+   "kind": "jarvis",
+   "data": "Vendredi 11 décembre de 18 h à 19 h, tu as déjà « séance de sport » de 18 h à 19 h. Je le mets plutôt de 19 h à 20 h ?\nSinon, dis une autre heure, ou « ajoute-le quand même »."
+  },
+  {
+   "t": 1796747261.5185542,
+   "kind": "state",
+   "data": "speaking"
+  },
+  {
+   "t": 1796747261.5185542,
+   "kind": "speak_start",
+   "data": "Vendredi 11 décembre de 18 h à 19 h, tu as déjà « séance de sport » de 18 h à 19 h. Je le mets plutôt de 19 h à 20 h ?"
+  },
+  {
+   "t": 1796747272.4269736,
+   "kind": "speak_end",
+   "data": null
+  },
+  {
+   "t": 1796747272.4269736,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796747272.4284904,
+   "kind": "state",
+   "data": "idle"
+  },
+  {
+   "t": 1796747272.4284904,
+   "kind": "state",
+   "data": "listening"
+  },
+  {
+   "t": 1796747272.8690152,
+   "kind": "inject",
+   "data": {
+    "wav": "non_4876941fa5.wav",
+    "duration": 1.22
+   }
+  },
+  {
+   "t": 1796747274.8350468,
+   "kind": "user",
+   "data": "Non ?"
+  },
+  {
+   "t": 1796747274.8350468,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796747274.836054,
+   "kind": "jarvis",
+   "data": "D'accord, j'annule."
+  },
+  {
+   "t": 1796747274.836054,
+   "kind": "state",
+   "data": "speaking"
+  },
+  {
+   "t": 1796747274.836054,
+   "kind": "speak_start",
+   "data": "D'accord, j'annule."
+  },
+  {
+   "t": 1796747276.6795812,
+   "kind": "speak_end",
+   "data": null
+  },
+  {
+   "t": 1796747276.680582,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796747276.680582,
+   "kind": "state",
+   "data": "idle"
+  },
+  {
+   "t": 1796747279.280886,
+   "kind": "inject",
+   "data": {
+    "wav": "ok_jarvis_supprime_la_s_ance_de_sport_de_9ccfae3f20.wav",
+    "duration": 4.23
+   }
+  },
+  {
+   "t": 1796747281.7535586,
+   "kind": "state",
+   "data": "listening"
+  },
+  {
+   "t": 1796747284.2108831,
+   "kind": "user",
+   "data": "supprime la séance de sport de vendredi."
+  },
+  {
+   "t": 1796747284.2108831,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796747285.550424,
+   "kind": "call",
+   "data": {
+    "name": "agenda",
+    "arguments": "(privé)"
+   }
+  },
+  {
+   "t": 1796747285.7769635,
+   "kind": "jarvis",
+   "data": "Je supprime « séance de sport », vendredi 11 décembre de 18 h à 19 h, dans ton agenda principal ?"
+  },
+  {
+   "t": 1796747285.7769635,
+   "kind": "state",
+   "data": "speaking"
+  },
+  {
+   "t": 1796747285.7769635,
+   "kind": "speak_start",
+   "data": "Je supprime « séance de sport », vendredi 11 décembre de 18 h à 19 h, dans ton agenda principal ?"
+  },
+  {
+   "t": 1796747293.2992454,
+   "kind": "speak_end",
+   "data": null
+  },
+  {
+   "t": 1796747293.2997694,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796747293.2997694,
+   "kind": "state",
+   "data": "idle"
+  },
+  {
+   "t": 1796747293.2997694,
+   "kind": "state",
+   "data": "listening"
+  },
+  {
+   "t": 1796747293.664119,
+   "kind": "inject",
+   "data": {
+    "wav": "oui_dc4773fdb1.wav",
+    "duration": 1.22
+   }
+  },
+  {
+   "t": 1796747295.6223552,
+   "kind": "user",
+   "data": "Oui."
+  },
+  {
+   "t": 1796747295.6223552,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796747295.955709,
+   "kind": "step",
+   "data": "✓ agenda → J'ai supprimé « séance de sport », vendredi 11 décembre de 18 h à 19 h."
+  },
+  {
+   "t": 1796747296.7534113,
+   "kind": "jarvis",
+   "data": "J'ai supprimé « séance de sport », vendredi 11 décembre de 18 h à 19 h."
+  },
+  {
+   "t": 1796747296.7534113,
+   "kind": "state",
+   "data": "speaking"
+  },
+  {
+   "t": 1796747296.7539341,
+   "kind": "speak_start",
+   "data": "J'ai supprimé « séance de sport », vendredi 11 décembre de 18 h à 19 h."
+  },
+  {
+   "t": 1796747303.1498158,
+   "kind": "speak_end",
+   "data": null
+  },
+  {
+   "t": 1796747303.1498158,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796747303.1498158,
+   "kind": "state",
+   "data": "idle"
+  }
+ ],
+ "checks": [
+  [
+   1796747234.0349061,
+   "Planning lu par l'API Google Calendar"
+  ],
+  [
+   1796747251.659443,
+   "Événement créé directement : « séance de sport » vendredi 11 décembre de 18 h à 19 h"
+  ],
+  [
+   1796747272.518901,
+   "Conflit détecté : Jarvis propose une autre heure et attend la réponse"
+  ],
+  [
+   1796747293.3330314,
+   "Suppression : l'événement exact est nommé avant confirmation"
+  ],
+  [
+   1796747305.1771672,
+   "Événement supprimé de Google Agenda"
+  ]
+ ],
+ "notes": [],
+ "options": {
+  "out": [
+   2580,
+   1080
+  ],
+  "captions": true,
+  "check_align": 7,
+  "check_margins": [
+   28,
+   900
+  ],
+  "blur": [
+   [
+    22,
+    112,
+    1760,
+    36
+   ],
+   [
+    22,
+    186,
+    1760,
+    30
+   ]
+  ],
+  "normalize": false
+ }
+}

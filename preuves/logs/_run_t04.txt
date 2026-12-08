@@ -1,0 +1,27 @@
+﻿17:40:22 === t04 : Discord : envoi à loler2 avec confirmation vocale, puis correction.
+17:40:28   ouverture préalable : J'ai ouvert @ME sur Discord.
+17:40:30 ● REC 04_discord_envoi_confirme
+17:40:31   VOUS (clavier) : envoie « Coucou, ceci est un test de Jarvis ! » à loler2 sur Discord
+17:40:47    [call] {'name': 'discord_send', 'arguments': '(privé)'}
+17:40:47    [jarvis] J'envoie « Coucou, ceci est un test de Jarvis ! » à @ME sur Discord ?
+17:40:47   ✔ Confirmation : la destination réelle est nommée avant l'envoi
+17:40:47   VOUS (voix) : Oui.
+17:41:05    [user] Oui.
+17:41:05    [step] ✓ discord_send → J'ai envoyé « Coucou, ceci est un test de Jarvis ! » à @ME sur Discord.
+17:41:05    [jarvis] J'ai envoyé « Coucou, ceci est un test de Jarvis ! » à @ME sur Discord.
+17:41:05   ✔ Message envoyé et vu dans la conversation (outil discord_send)
+17:41:07   VOUS (clavier) : demande à loler2 sur Discord s'il est dispo demain
+17:41:21    [call] {'name': 'discord_send', 'arguments': '(privé)'}
+17:41:21    [jarvis] J'envoie « Es-tu dispo demain ? » à @ME sur Discord ?
+17:41:21   VOUS (voix) : Non, écris plutôt : tu es dispo ce soir ?
+17:41:36    [user] Non, écris plus tôt, tu es dispo ce soir.
+17:41:36    [call] {'name': 'discord_send', 'arguments': '(privé)'}
+17:41:36    [jarvis] J'envoie « Tu es dispo ce soir ? » à @ME sur Discord ?
+17:41:36   ✔ Correction prise en compte : nouveau texte relu avant l'envoi
+17:41:36   VOUS (voix) : Oui.
+17:41:53    [user] Oui.
+17:41:53    [step] ✓ discord_send → J'ai envoyé « Tu es dispo ce soir ? » à @ME sur Discord.
+17:41:53    [jarvis] J'ai envoyé « Tu es dispo ce soir ? » à @ME sur Discord.
+17:41:53   ✔ Message corrigé envoyé
+17:41:56 ■ STOP 04_discord_envoi_confirme (86 s)
+17:42:05   → vidéo : C:\delivery\2\EpyJarvis\preuves\videos\04_discord_envoi_confirme.mp4 (décalage son +0.036 s)

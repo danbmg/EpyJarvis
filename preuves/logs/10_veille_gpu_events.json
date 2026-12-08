@@ -1,0 +1,184 @@
+{
+ "video_start": 1796745696.956733,
+ "audio_start": 1796745696.9151268,
+ "started_at": 1796745697.009037,
+ "stopped_at": 1796745724.6728973,
+ "events": [
+  {
+   "t": 1796745692.0762947,
+   "kind": "step",
+   "data": "· aucun outil utilisé"
+  },
+  {
+   "t": 1796745692.0768147,
+   "kind": "jarvis",
+   "data": "La capitale de l'Australie est Canberra."
+  },
+  {
+   "t": 1796745692.0773425,
+   "kind": "state",
+   "data": "speaking"
+  },
+  {
+   "t": 1796745692.0773425,
+   "kind": "speak_start",
+   "data": "La capitale de l'Australie est Canberra."
+  },
+  {
+   "t": 1796745695.0664604,
+   "kind": "speak_end",
+   "data": null
+  },
+  {
+   "t": 1796745695.0664604,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796745695.0664604,
+   "kind": "state",
+   "data": "idle"
+  },
+  {
+   "t": 1796745697.8960204,
+   "kind": "inject",
+   "data": {
+    "wav": "ok_jarvis_mets_toi_en_veille_cbb7bafc73.wav",
+    "duration": 3.06
+   }
+  },
+  {
+   "t": 1796745700.3148584,
+   "kind": "state",
+   "data": "listening"
+  },
+  {
+   "t": 1796745701.657355,
+   "kind": "user",
+   "data": "mets-toi en veille."
+  },
+  {
+   "t": 1796745701.657355,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796745701.6608663,
+   "kind": "step",
+   "data": "✓ jarvis_sleep → Je me mets en veille."
+  },
+  {
+   "t": 1796745701.6608663,
+   "kind": "jarvis",
+   "data": "Je me mets en veille."
+  },
+  {
+   "t": 1796745701.6618676,
+   "kind": "state",
+   "data": "speaking"
+  },
+  {
+   "t": 1796745701.6623755,
+   "kind": "speak_start",
+   "data": "Je me mets en veille."
+  },
+  {
+   "t": 1796745703.6042497,
+   "kind": "speak_end",
+   "data": null
+  },
+  {
+   "t": 1796745703.6042497,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796745703.6434064,
+   "kind": "info",
+   "data": "En veille. Dites « Ok Jarvis » pour me réveiller."
+  },
+  {
+   "t": 1796745703.643967,
+   "kind": "state",
+   "data": "sleeping"
+  },
+  {
+   "t": 1796745708.8081586,
+   "kind": "inject",
+   "data": {
+    "wav": "ok_jarvis_c_est_quoi_la_capitale_du_cana_61d7a08b57.wav",
+    "duration": 3.77
+   }
+  },
+  {
+   "t": 1796745711.4400837,
+   "kind": "state",
+   "data": "listening"
+  },
+  {
+   "t": 1796745713.2508993,
+   "kind": "user",
+   "data": "c'est quoi la capitale du Canada ?"
+  },
+  {
+   "t": 1796745713.2508993,
+   "kind": "info",
+   "data": "Je me réveille..."
+  },
+  {
+   "t": 1796745713.2518988,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796745718.5539703,
+   "kind": "step",
+   "data": "· aucun outil utilisé"
+  },
+  {
+   "t": 1796745718.5545042,
+   "kind": "jarvis",
+   "data": "La capitale du Canada est Ottawa."
+  },
+  {
+   "t": 1796745718.5545042,
+   "kind": "state",
+   "data": "speaking"
+  },
+  {
+   "t": 1796745718.5550408,
+   "kind": "speak_start",
+   "data": "La capitale du Canada est Ottawa."
+  },
+  {
+   "t": 1796745721.3384507,
+   "kind": "speak_end",
+   "data": null
+  },
+  {
+   "t": 1796745721.3384507,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796745721.3394446,
+   "kind": "state",
+   "data": "idle"
+  }
+ ],
+ "checks": [
+  [
+   1796745697.863279,
+   "Mémoire graphique utilisée : 11.9 Go (Qwen3 8B + Whisper chargés)"
+  ],
+  [
+   1796745708.7706168,
+   "En veille : 11.9 Go → 4.8 Go (7.1 Go libérés)"
+  ],
+  [
+   1796745723.4723501,
+   "Réveil : réponse en 5.3 s (modèle rechargé), 12.0 Go utilisés"
+  ]
+ ],
+ "notes": []
+}

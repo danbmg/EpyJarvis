@@ -1,0 +1,27 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 2580
+PlayResY: 1080
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Segoe UI,40,&H00FFFFFF,&H00FFFFFF,&HB0170E0A,&HB0170E0A,1,0,0,0,100,100,0,0,3,14,0,7,24,24,22,1
+Style: User,Segoe UI,36,&H00FFD400,&H00FFFFFF,&HC0000000,&HC0000000,1,0,0,0,100,100,0,0,3,12,0,1,28,900,150,1
+Style: Jarvis,Segoe UI,34,&H00F0E6E0,&H00FFFFFF,&HC0000000,&HC0000000,0,0,0,0,100,100,0,0,3,12,0,1,28,900,40,1
+Style: Check,Segoe UI,30,&H0088FF00,&H00FFFFFF,&HC0000000,&HC0000000,1,0,0,0,100,100,0,0,3,10,0,7,28,900,120,1
+Style: Note,Segoe UI,30,&H0000AAFF,&H00FFFFFF,&HC0000000,&HC0000000,1,0,0,0,100,100,0,0,3,12,0,4,28,900,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:01:17.31,Title,,0,0,0,,02 · Questions sur le PC : matériel, Steam, fichiers
+Dialogue: 1,0:00:00.88,0:00:06.29,User,,0,0,0,,VOUS (voix) : Ok Jarvis, comment va mon PC ?\N{\fs28\c&HC8C8C8&}Whisper a entendu : « comment va mon PC ? »
+Dialogue: 1,0:00:38.69,0:00:44.73,User,,0,0,0,,VOUS (voix) : Ok Jarvis, à quoi j'ai le plus joué sur Steam ?\N{\fs28\c&HC8C8C8&}Whisper a entendu : « à quoi j'ai le plus joué sur Steam ? »
+Dialogue: 1,0:01:00.45,0:01:06.55,User,,0,0,0,,VOUS (voix) : Ok Jarvis, combien de fichiers sur mon bureau ?\N{\fs28\c&HC8C8C8&}Whisper a entendu : « combien de fichiers sur mon bureau ? »
+Dialogue: 1,0:00:15.17,0:00:37.16,Jarvis,,0,0,0,,JARVIS : Ton PC va bien. Le processeur et la mémoire sont à 22 % et 61 % d'utilisation respectivement.\NLes disques sont à 61 % et 37 % d'utilisation, et la carte graphique est à 9 % d'utilisation.\NLa température de la carte graphique est de 43 C. La santé des disques est bonne.
+Dialogue: 1,0:00:45.87,0:00:58.86,Jarvis,,0,0,0,,JARVIS : Tu as le plus joué à Rocket League (269 heures) et à Palworld (252 heures). La dernière fois\Nque tu as joué à OpenFront, c'était le 07/12/2026.
+Dialogue: 1,0:01:09.10,0:01:12.64,Jarvis,,0,0,0,,JARVIS : Il y a 41 fichiers sur ton bureau.
+Dialogue: 2,0:00:38.65,0:01:17.31,Check,,0,0,120,,✔ Outil system_health : processeur, mémoire, carte graphique, disques
+Dialogue: 2,0:01:00.41,0:01:17.31,Check,,0,0,164,,✔ Temps de jeu lu dans localconfig.vdf (bibliothèque Steam locale)
+Dialogue: 2,0:01:14.11,0:01:17.31,Check,,0,0,208,,✔ Script PowerShell en lecture seule exécuté sans confirmation
+Dialogue: 2,0:01:14.21,0:01:17.31,Check,,0,0,252,,✔ Vérifié par le script : 41 éléments sur le Bureau — réponse exacte
