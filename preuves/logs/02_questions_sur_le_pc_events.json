@@ -1,0 +1,201 @@
+{
+ "video_start": 1796745152.613599,
+ "audio_start": 1796745152.5727806,
+ "started_at": 1796745152.6659923,
+ "stopped_at": 1796745227.9266949,
+ "events": [
+  {
+   "t": 1796745153.4899104,
+   "kind": "inject",
+   "data": {
+    "wav": "ok_jarvis_comment_va_mon_pc_83afede8a1.wav",
+    "duration": 3.21
+   }
+  },
+  {
+   "t": 1796745155.9398093,
+   "kind": "state",
+   "data": "listening"
+  },
+  {
+   "t": 1796745157.4065313,
+   "kind": "user",
+   "data": "comment va mon PC ?"
+  },
+  {
+   "t": 1796745157.4075387,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796745165.8714027,
+   "kind": "step",
+   "data": "✓ system_health → Processeur : 22 % utilisé (16 cœurs logiques)."
+  },
+  {
+   "t": 1796745167.7877903,
+   "kind": "jarvis",
+   "data": "Ton PC va bien. Le processeur et la mémoire sont à 22 % et 61 % d'utilisation respectivement. Les disques sont à 61 % et 37 % d'utilisation, et la carte graphique est à 9 % d'utilisation. La température de la carte graphique est de 43 °C. La santé des disques est bonne."
+  },
+  {
+   "t": 1796745167.7883081,
+   "kind": "state",
+   "data": "speaking"
+  },
+  {
+   "t": 1796745167.7883081,
+   "kind": "speak_start",
+   "data": "Ton PC va bien. Le processeur et la mémoire sont à 22 % et 61 % d'utilisation respectivement. Les disques sont à 61 % et 37 % d'utilisation, et la carte graphique est à 9 % d'utilisation. La température de la carte graphique est de 43 C. La santé des disques est bonne."
+  },
+  {
+   "t": 1796745189.1761274,
+   "kind": "speak_end",
+   "data": null
+  },
+  {
+   "t": 1796745189.1776319,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796745189.1776319,
+   "kind": "state",
+   "data": "idle"
+  },
+  {
+   "t": 1796745191.3066955,
+   "kind": "inject",
+   "data": {
+    "wav": "ok_jarvis_quoi_j_ai_le_plus_jou_sur_stea_10e3a4f5b4.wav",
+    "duration": 3.85
+   }
+  },
+  {
+   "t": 1796745193.7906475,
+   "kind": "state",
+   "data": "listening"
+  },
+  {
+   "t": 1796745195.8399668,
+   "kind": "user",
+   "data": "à quoi j'ai le plus joué sur Steam ?"
+  },
+  {
+   "t": 1796745195.8399668,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796745197.1011047,
+   "kind": "step",
+   "data": "✓ steam_library → 14 jeux installés."
+  },
+  {
+   "t": 1796745198.4817472,
+   "kind": "jarvis",
+   "data": "Tu as le plus joué à Rocket League (269 heures) et à Palworld (252 heures). La dernière fois que tu as joué à OpenFront, c'était le 07/12/2026."
+  },
+  {
+   "t": 1796745198.4822783,
+   "kind": "state",
+   "data": "speaking"
+  },
+  {
+   "t": 1796745198.4822783,
+   "kind": "speak_start",
+   "data": "Tu as le plus joué à Rocket League (269 heures) et à Palworld (252 heures). La dernière fois que tu as joué à OpenFront, c'était le 07/12/2026."
+  },
+  {
+   "t": 1796745210.8783154,
+   "kind": "speak_end",
+   "data": null
+  },
+  {
+   "t": 1796745210.8783154,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796745210.8788192,
+   "kind": "state",
+   "data": "idle"
+  },
+  {
+   "t": 1796745213.0599234,
+   "kind": "inject",
+   "data": {
+    "wav": "ok_jarvis_combien_de_fichiers_sur_mon_bu_cf1c7689fa.wav",
+    "duration": 3.88
+   }
+  },
+  {
+   "t": 1796745215.5372193,
+   "kind": "state",
+   "data": "listening"
+  },
+  {
+   "t": 1796745217.661367,
+   "kind": "user",
+   "data": "combien de fichiers sur mon bureau ?"
+  },
+  {
+   "t": 1796745217.6623669,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796745221.23376,
+   "kind": "step",
+   "data": "✓ powershell script=Get-ChildItem -Path \"C:\\Users\\$env:USERNAME\\Desktop\" | Measure-Object -Li → Lines Words Characters Property"
+  },
+  {
+   "t": 1796745221.7096512,
+   "kind": "jarvis",
+   "data": "Il y a 41 fichiers sur ton bureau."
+  },
+  {
+   "t": 1796745221.7101705,
+   "kind": "state",
+   "data": "speaking"
+  },
+  {
+   "t": 1796745221.7101705,
+   "kind": "speak_start",
+   "data": "Il y a 41 fichiers sur ton bureau."
+  },
+  {
+   "t": 1796745224.6580014,
+   "kind": "speak_end",
+   "data": null
+  },
+  {
+   "t": 1796745224.6590054,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796745224.6590054,
+   "kind": "state",
+   "data": "idle"
+  }
+ ],
+ "checks": [
+  [
+   1796745191.2669582,
+   "Outil system_health : processeur, mémoire, carte graphique, disques"
+  ],
+  [
+   1796745213.0212917,
+   "Temps de jeu lu dans localconfig.vdf (bibliothèque Steam locale)"
+  ],
+  [
+   1796745226.725863,
+   "Script PowerShell en lecture seule exécuté sans confirmation"
+  ],
+  [
+   1796745226.825863,
+   "Vérifié par le script : 41 éléments sur le Bureau — réponse exacte"
+  ]
+ ],
+ "notes": []
+}

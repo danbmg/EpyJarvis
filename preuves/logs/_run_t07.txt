@@ -1,0 +1,33 @@
+﻿17:30:22 === t07 : Web et YouTube.
+17:30:24 ● REC 07_web_et_youtube
+17:30:25   VOUS (voix) : Ok Jarvis, quel temps fera-t-il demain à Nice ?
+17:30:39    [user] quel temps fera-t-il demain à Nice ?
+17:30:39    [call] {'name': 'web_search', 'arguments': {'query': 'temps à Nice demain'}}
+17:30:39    [step] ✓ web_search query=temps à Nice demain → Aucun résultat pour « temps à Nice demain ».
+17:30:39    [jarvis] Désolé, je n'ai pas trouvé d'information sur le temps à Nice demain.
+17:30:39   ✔ Réponse tirée d'une vraie recherche web (outil web_search)
+17:30:39   VOUS (voix) : Ok Jarvis, lance une vidéo de Squeezie.
+17:30:55    [user] lance une vidéo de Squeezie.
+17:30:55    [call] {'name': 'youtube_play', 'arguments': {'query': 'Squeezie'}}
+17:30:55    [step] ✓ youtube_play query=Squeezie → Je lance « QUI AURA L'OBJET PIÉGÉ ? (ft Sylvain, Mastu & Théodort) » sur YouTube.
+17:30:55    [jarvis] Je lance « QUI AURA L'OBJET PIÉGÉ ? (ft Sylvain, Mastu & Théodort) » sur YouTube.
+17:30:55   ✔ Vidéo ouverte : (3) QUI AURA L'OBJET PIÉGÉ ? (ft Sylvain, Mastu & Théodort)
+17:31:05   VOUS (voix) : Ok Jarvis, avance de 30 secondes.
+17:31:14    [user] avance de 30 secondes.
+17:31:14    [call] {'name': 'youtube_control', 'arguments': {'action': 'forward', 'seconds': 30}}
+17:31:14    [step] ✓ youtube_control action=forward seconds=30 → J'avance la vidéo de 30 secondes.
+17:31:14    [jarvis] J'avance la vidéo de 30 secondes.
+17:31:14   ✔ Touche « l » envoyée à l'onglet YouTube (+10 s ×3)
+17:31:21   VOUS (voix) : Ok Jarvis, mets pause.
+17:31:27    [user] mets pause.
+17:31:27    [call] {'name': 'media', 'arguments': {'command': 'pause'}}
+17:31:27    [step] ✓ media command=pause → C'est en pause.
+17:31:27    [jarvis] C'est en pause.
+17:31:29   VOUS (voix) : Ok Jarvis, ferme cet onglet.
+17:31:38    [user] ferme cet onglet.
+17:31:38    [call] {'name': 'close_tab', 'arguments': {}}
+17:31:38    [step] ✓ close_tab → J'ai fermé l'onglet ouvert dans brave.
+17:31:38    [jarvis] J'ai fermé l'onglet ouvert dans brave.
+17:31:39   ✔ Onglet YouTube fermé, navigateur toujours ouvert
+17:31:41 ■ STOP 07_web_et_youtube (77 s)
+17:31:51   → vidéo : C:\delivery\2\EpyJarvis\preuves\videos\07_web_et_youtube.mp4 (décalage son +0.044 s)

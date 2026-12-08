@@ -112,7 +112,7 @@ docs/                    start.md (lancer), features.md (fonctions et API), demo
 ## Tests et benchmark
 
 ```powershell
-.\.venv\Scripts\python.exe -m unittest discover tests   # 233 tests, ~18 s
+.\.venv\Scripts\python.exe -m unittest discover tests   # 241 tests, ~45 s
 .\.venv\Scripts\python.exe -m bench.run                 # 176 cas, ~2 min, Ollama requis
 .\.venv\Scripts\python.exe -m bench.run --model-only    # le modèle seul, sans les commandes directes
 ```
@@ -121,3 +121,6 @@ Score actuel (premier outil choisi, avec ses arguments) : **98,9 %** (174/176 do
 commandes directes (95,0 % pour le modèle seul), ~450 ms en moyenne sur une RTX 5060 Ti (84 % avec qwen2.5:7b seul). Le pilotage
 d'une application en plusieurs étapes reste le point faible : voir
 [docs/choices.md](docs/choices.md#4-le-modèle--qwen3-8b).
+
+Preuves filmées (13 vidéos avec le son, vérifications automatiques, présentation PowerPoint) :
+[preuves/README.md](preuves/README.md).

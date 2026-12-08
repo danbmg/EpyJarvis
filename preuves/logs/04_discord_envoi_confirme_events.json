@@ -1,0 +1,327 @@
+{
+ "video_start": 1796748030.413657,
+ "audio_start": 1796748030.378104,
+ "started_at": 1796748030.4652355,
+ "stopped_at": 1796748116.3974812,
+ "events": [
+  {
+   "t": 1796748035.8020737,
+   "kind": "typed",
+   "data": "envoie « Coucou, ceci est un test de Jarvis ! » à loler2 sur Discord"
+  },
+  {
+   "t": 1796748035.8166022,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796748037.006766,
+   "kind": "call",
+   "data": {
+    "name": "discord_send",
+    "arguments": "(privé)"
+   }
+  },
+  {
+   "t": 1796748041.5516055,
+   "kind": "jarvis",
+   "data": "J'envoie « Coucou, ceci est un test de Jarvis ! » à @ME sur Discord ?"
+  },
+  {
+   "t": 1796748041.5516055,
+   "kind": "state",
+   "data": "speaking"
+  },
+  {
+   "t": 1796748041.5516055,
+   "kind": "speak_start",
+   "data": "J'envoie « Coucou, ceci est un test de Jarvis ! » à @ME sur Discord ?"
+  },
+  {
+   "t": 1796748047.50217,
+   "kind": "speak_end",
+   "data": null
+  },
+  {
+   "t": 1796748047.50217,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796748047.50217,
+   "kind": "state",
+   "data": "idle"
+  },
+  {
+   "t": 1796748047.5031657,
+   "kind": "state",
+   "data": "listening"
+  },
+  {
+   "t": 1796748047.9086134,
+   "kind": "inject",
+   "data": {
+    "wav": "oui_dc4773fdb1.wav",
+    "duration": 1.22
+   }
+  },
+  {
+   "t": 1796748049.8072882,
+   "kind": "user",
+   "data": "Oui."
+  },
+  {
+   "t": 1796748049.8072882,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796748056.940026,
+   "kind": "step",
+   "data": "✓ discord_send → J'ai envoyé « Coucou, ceci est un test de Jarvis ! » à @ME sur Discord."
+  },
+  {
+   "t": 1796748057.6059177,
+   "kind": "jarvis",
+   "data": "J'ai envoyé « Coucou, ceci est un test de Jarvis ! » à @ME sur Discord."
+  },
+  {
+   "t": 1796748057.6059177,
+   "kind": "state",
+   "data": "speaking"
+  },
+  {
+   "t": 1796748057.6064365,
+   "kind": "speak_start",
+   "data": "J'ai envoyé « Coucou, ceci est un test de Jarvis ! » à @ME sur Discord."
+  },
+  {
+   "t": 1796748063.5655367,
+   "kind": "speak_end",
+   "data": null
+  },
+  {
+   "t": 1796748063.5655367,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796748063.5655367,
+   "kind": "state",
+   "data": "idle"
+  },
+  {
+   "t": 1796748071.0829568,
+   "kind": "typed",
+   "data": "demande à loler2 sur Discord s'il est dispo demain"
+  },
+  {
+   "t": 1796748071.1012666,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796748072.2648506,
+   "kind": "call",
+   "data": {
+    "name": "discord_send",
+    "arguments": "(privé)"
+   }
+  },
+  {
+   "t": 1796748076.7760882,
+   "kind": "jarvis",
+   "data": "J'envoie « Es-tu dispo demain ? » à @ME sur Discord ?"
+  },
+  {
+   "t": 1796748076.7770975,
+   "kind": "state",
+   "data": "speaking"
+  },
+  {
+   "t": 1796748076.7770975,
+   "kind": "speak_start",
+   "data": "J'envoie « Es-tu dispo demain ? » à @ME sur Discord ?"
+  },
+  {
+   "t": 1796748081.346188,
+   "kind": "speak_end",
+   "data": null
+  },
+  {
+   "t": 1796748081.347193,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796748081.347193,
+   "kind": "state",
+   "data": "idle"
+  },
+  {
+   "t": 1796748081.347193,
+   "kind": "state",
+   "data": "listening"
+  },
+  {
+   "t": 1796748081.3979082,
+   "kind": "inject",
+   "data": {
+    "wav": "non_cris_plut_t_tu_es_dispo_ce_soir_b7ec57ac93.wav",
+    "duration": 3.84
+   }
+  },
+  {
+   "t": 1796748085.903646,
+   "kind": "user",
+   "data": "Non, écris plus tôt, tu es dispo ce soir."
+  },
+  {
+   "t": 1796748085.903646,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796748086.6790905,
+   "kind": "call",
+   "data": {
+    "name": "discord_send",
+    "arguments": "(privé)"
+   }
+  },
+  {
+   "t": 1796748091.1888063,
+   "kind": "jarvis",
+   "data": "J'envoie « Tu es dispo ce soir ? » à @ME sur Discord ?"
+  },
+  {
+   "t": 1796748091.1888063,
+   "kind": "state",
+   "data": "speaking"
+  },
+  {
+   "t": 1796748091.189806,
+   "kind": "speak_start",
+   "data": "J'envoie « Tu es dispo ce soir ? » à @ME sur Discord ?"
+  },
+  {
+   "t": 1796748096.000383,
+   "kind": "speak_end",
+   "data": null
+  },
+  {
+   "t": 1796748096.000383,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796748096.000383,
+   "kind": "state",
+   "data": "idle"
+  },
+  {
+   "t": 1796748096.000383,
+   "kind": "state",
+   "data": "listening"
+  },
+  {
+   "t": 1796748096.4706311,
+   "kind": "inject",
+   "data": {
+    "wav": "oui_dc4773fdb1.wav",
+    "duration": 1.22
+   }
+  },
+  {
+   "t": 1796748098.3926413,
+   "kind": "user",
+   "data": "Oui."
+  },
+  {
+   "t": 1796748098.3936427,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796748105.5583644,
+   "kind": "step",
+   "data": "✓ discord_send → J'ai envoyé « Tu es dispo ce soir ? » à @ME sur Discord."
+  },
+  {
+   "t": 1796748106.1436527,
+   "kind": "jarvis",
+   "data": "J'ai envoyé « Tu es dispo ce soir ? » à @ME sur Discord."
+  },
+  {
+   "t": 1796748106.1441643,
+   "kind": "state",
+   "data": "speaking"
+  },
+  {
+   "t": 1796748106.1441643,
+   "kind": "speak_start",
+   "data": "J'ai envoyé « Tu es dispo ce soir ? » à @ME sur Discord."
+  },
+  {
+   "t": 1796748111.1423926,
+   "kind": "speak_end",
+   "data": null
+  },
+  {
+   "t": 1796748111.143397,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796748111.143397,
+   "kind": "state",
+   "data": "idle"
+  }
+ ],
+ "checks": [
+  [
+   1796748047.5775912,
+   "Confirmation : la destination réelle est nommée avant l'envoi"
+  ],
+  [
+   1796748065.6672761,
+   "Message envoyé et vu dans la conversation (outil discord_send)"
+  ],
+  [
+   1796748096.1396446,
+   "Correction prise en compte : nouveau texte relu avant l'envoi"
+  ],
+  [
+   1796748113.196324,
+   "Message corrigé envoyé"
+  ]
+ ],
+ "notes": [],
+ "options": {
+  "out": [
+   1920,
+   1080
+  ],
+  "captions": false,
+  "check_align": 9,
+  "check_margins": [
+   1190,
+   30
+  ],
+  "blur": [
+   [
+    790,
+    30,
+    385,
+    1010
+   ],
+   [
+    1178,
+    80,
+    742,
+    750
+   ]
+  ],
+  "normalize": false
+ }
+}

@@ -2,6 +2,7 @@
 
 import tempfile
 import threading
+import time
 import unittest
 import urllib.parse
 import urllib.request
@@ -9,7 +10,7 @@ from pathlib import Path
 from unittest import mock
 
 from jarvis.tools import Toolbox, spotify
-from jarvis.tools.spotify import ApiError, SpotifyClient, _match_playlist, _safe, challenge
+from jarvis.tools.spotify import ApiError, SpotifyClient, SpotifyError, _match_playlist, _safe, challenge
 
 PLAYLISTS = {"items": [{"name": "Chill du soir", "uri": "spotify:playlist:chill"},
                        {"name": "Phonk 🔥", "uri": "spotify:playlist:phonk"}], "next": None}
@@ -145,6 +146,14 @@ class PlayTest(unittest.TestCase):
             "uri": "spotify:track:fr", "name": "Get Lucky", "linked_from": {"uri": "spotify:track:lucky"}}}})
         self.assertTrue(client.play("get lucky").ok)
 
+    def test_artist_without_context_counts(self):  # Spotify renvoie « context: null » pour un artiste
+        def player(artist):
+            return {("GET", "/me/player"): {"is_playing": True, "context": None, "item": {
+                "uri": "spotify:track:atw", "name": "Around the World", "album": {"uri": "spotify:album:homework"},
+                "artists": [{"uri": "spotify:artist:" + artist, "name": "?"}]}}}
+        self.assertEqual(FakeSpotify(player("daft")).play("daft punk").message, "Je lance Daft Punk.")
+        self.assertFalse(FakeSpotify(player("autre")).play("daft punk").ok)  # titre d'un autre artiste
+
     def test_other_device_is_named(self):
         devices = {"devices": [{"id": "pc", "name": "MON-PC"}, {"id": "bureau", "name": "PC-BUREAU", "is_active": True}]}
         client = FakeSpotify({("GET", "/me/player/devices"): devices})
@@ -183,6 +192,17 @@ class OtherToolsTest(unittest.TestCase):
         result = _safe(client.pause)()
         self.assertFalse(result.ok)
         self.assertIn("spotify login", result.message)
+
+    def test_answer_that_is_not_json(self):  # PUT /me/player/pause répond parfois du texte : la pause a eu lieu
+        client = SpotifyClient("id", "http://127.0.0.1:8765/callback", Path("inexistant.json"))
+        client._token = {"access_token": "t", "expires_at": time.time() + 3600}
+        resp = mock.MagicMock()
+        resp.__enter__.return_value.read.return_value = b"ok, paused"
+        with mock.patch.object(spotify.urllib.request, "urlopen", return_value=resp):
+            self.assertEqual(client.api("PUT", "/me/player/pause"), {})
+            self.assertTrue(client.pause().ok)
+            with self.assertRaises(SpotifyError):  # une lecture illisible n'est pas « rien »
+                client.api("GET", "/me/player")
 
 
 class LoginTest(unittest.TestCase):

@@ -1,0 +1,396 @@
+{
+ "video_start": 1796749670.235201,
+ "audio_start": 1796749670.188505,
+ "started_at": 1796749670.2842314,
+ "stopped_at": 1796749757.7585483,
+ "events": [
+  {
+   "t": 1796749671.094333,
+   "kind": "inject",
+   "data": {
+    "wav": "ok_jarvis_mets_du_stromae_a553163b0a.wav",
+    "duration": 3.01
+   }
+  },
+  {
+   "t": 1796749673.5731392,
+   "kind": "state",
+   "data": "listening"
+  },
+  {
+   "t": 1796749674.8123655,
+   "kind": "user",
+   "data": "mets du Stromae."
+  },
+  {
+   "t": 1796749674.8133662,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796749675.4860764,
+   "kind": "call",
+   "data": {
+    "name": "spotify_play",
+    "arguments": {
+     "query": "Stromae"
+    }
+   }
+  },
+  {
+   "t": 1796749677.7034616,
+   "kind": "step",
+   "data": "✓ spotify_play query=Stromae → Je lance Stromae."
+  },
+  {
+   "t": 1796749678.0625591,
+   "kind": "jarvis",
+   "data": "Je lance Stromae sur Spotify."
+  },
+  {
+   "t": 1796749678.063079,
+   "kind": "state",
+   "data": "speaking"
+  },
+  {
+   "t": 1796749678.063079,
+   "kind": "speak_start",
+   "data": "Je lance Stromae sur Spotify."
+  },
+  {
+   "t": 1796749680.7112432,
+   "kind": "speak_end",
+   "data": null
+  },
+  {
+   "t": 1796749680.7112432,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796749680.7125084,
+   "kind": "state",
+   "data": "idle"
+  },
+  {
+   "t": 1796749691.1110992,
+   "kind": "inject",
+   "data": {
+    "wav": "ok_jarvis_qu_est_ce_qui_passe_9bffe02972.wav",
+    "duration": 2.84
+   }
+  },
+  {
+   "t": 1796749693.753376,
+   "kind": "state",
+   "data": "listening"
+  },
+  {
+   "t": 1796749694.591417,
+   "kind": "user",
+   "data": "qu'est-ce qui passe ?"
+  },
+  {
+   "t": 1796749694.591417,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796749695.2049894,
+   "kind": "step",
+   "data": "· aucun outil utilisé"
+  },
+  {
+   "t": 1796749695.2055156,
+   "kind": "jarvis",
+   "data": "Je passe « Alors on danse - Radio Edit » de Stromae sur Spotify."
+  },
+  {
+   "t": 1796749695.206046,
+   "kind": "state",
+   "data": "speaking"
+  },
+  {
+   "t": 1796749695.206046,
+   "kind": "speak_start",
+   "data": "Je passe « Alors on danse - Radio Edit » de Stromae sur Spotify."
+  },
+  {
+   "t": 1796749699.4086967,
+   "kind": "speak_end",
+   "data": null
+  },
+  {
+   "t": 1796749699.4086967,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796749699.4086967,
+   "kind": "state",
+   "data": "idle"
+  },
+  {
+   "t": 1796749704.6387706,
+   "kind": "inject",
+   "data": {
+    "wav": "ok_jarvis_mets_pause_attends_5_secondes_34d66e62a2.wav",
+    "duration": 5.08
+   }
+  },
+  {
+   "t": 1796749707.1090677,
+   "kind": "state",
+   "data": "listening"
+  },
+  {
+   "t": 1796749710.2951367,
+   "kind": "user",
+   "data": "mets pause, attends 5 secondes et passe à la suivante."
+  },
+  {
+   "t": 1796749710.2951367,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796749711.6721098,
+   "kind": "call",
+   "data": {
+    "name": "media",
+    "arguments": {
+     "command": "pause"
+    }
+   }
+  },
+  {
+   "t": 1796749711.6726453,
+   "kind": "call",
+   "data": {
+    "name": "wait",
+    "arguments": {
+     "seconds": 5
+    }
+   }
+  },
+  {
+   "t": 1796749711.6726453,
+   "kind": "call",
+   "data": {
+    "name": "media",
+    "arguments": {
+     "command": "next"
+    }
+   }
+  },
+  {
+   "t": 1796749711.984286,
+   "kind": "step",
+   "data": "✓ media command=pause → Spotify est en pause."
+  },
+  {
+   "t": 1796749716.9851935,
+   "kind": "step",
+   "data": "✓ wait seconds=5 → J'ai attendu 5 secondes."
+  },
+  {
+   "t": 1796749717.283291,
+   "kind": "step",
+   "data": "✓ media command=next → Morceau suivant."
+  },
+  {
+   "t": 1796749717.7338378,
+   "kind": "jarvis",
+   "data": "La musique de Stromae a changé."
+  },
+  {
+   "t": 1796749717.7343583,
+   "kind": "state",
+   "data": "speaking"
+  },
+  {
+   "t": 1796749717.7343583,
+   "kind": "speak_start",
+   "data": "La musique de Stromae a changé."
+  },
+  {
+   "t": 1796749720.2688284,
+   "kind": "speak_end",
+   "data": null
+  },
+  {
+   "t": 1796749720.2688284,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796749720.2698312,
+   "kind": "state",
+   "data": "idle"
+  },
+  {
+   "t": 1796749731.0823073,
+   "kind": "typed",
+   "data": "lance ma playlist phonk"
+  },
+  {
+   "t": 1796749731.0964363,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796749732.0460355,
+   "kind": "call",
+   "data": {
+    "name": "spotify_play",
+    "arguments": {
+     "query": "phonk"
+    }
+   }
+  },
+  {
+   "t": 1796749733.2152154,
+   "kind": "step",
+   "data": "✓ spotify_play query=phonk → Je lance ta playlist Phonk."
+  },
+  {
+   "t": 1796749733.613916,
+   "kind": "jarvis",
+   "data": "Je lance ta playlist Phonk sur Spotify."
+  },
+  {
+   "t": 1796749733.613916,
+   "kind": "state",
+   "data": "speaking"
+  },
+  {
+   "t": 1796749733.6144392,
+   "kind": "speak_start",
+   "data": "Je lance ta playlist Phonk sur Spotify."
+  },
+  {
+   "t": 1796749736.4243305,
+   "kind": "speak_end",
+   "data": null
+  },
+  {
+   "t": 1796749736.4253342,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796749736.4253342,
+   "kind": "state",
+   "data": "idle"
+  },
+  {
+   "t": 1796749747.8525255,
+   "kind": "inject",
+   "data": {
+    "wav": "ok_jarvis_pause_63ecd20449.wav",
+    "duration": 2.44
+   }
+  },
+  {
+   "t": 1796749750.135015,
+   "kind": "state",
+   "data": "listening"
+  },
+  {
+   "t": 1796749750.9674683,
+   "kind": "user",
+   "data": "pause."
+  },
+  {
+   "t": 1796749750.9674683,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796749750.9694858,
+   "kind": "call",
+   "data": {
+    "name": "media",
+    "arguments": {
+     "command": "pause"
+    }
+   }
+  },
+  {
+   "t": 1796749751.2659113,
+   "kind": "step",
+   "data": "✓ media command=pause → Spotify est en pause."
+  },
+  {
+   "t": 1796749751.2669148,
+   "kind": "jarvis",
+   "data": "Spotify est en pause."
+  },
+  {
+   "t": 1796749751.2669148,
+   "kind": "state",
+   "data": "speaking"
+  },
+  {
+   "t": 1796749751.2669148,
+   "kind": "speak_start",
+   "data": "Spotify est en pause."
+  },
+  {
+   "t": 1796749753.3758519,
+   "kind": "speak_end",
+   "data": null
+  },
+  {
+   "t": 1796749753.3758519,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796749753.3758519,
+   "kind": "state",
+   "data": "idle"
+  }
+ ],
+ "checks": [
+  [
+   1796749685.0790675,
+   "API Spotify : lecture en cours — Stromae – Alors on danse - Radio Edit"
+  ],
+  [
+   1796749685.0790675,
+   "Artiste : lecture confirmée, sans faux échec (corrigé)"
+  ],
+  [
+   1796749724.3442967,
+   "Actions enchaînées : media → wait → media"
+  ],
+  [
+   1796749724.3442967,
+   "Morceau suivant en lecture — Arcane, Stromae, Pomme – Ma Meilleure Ennemie - from the series Arcane League of Legends"
+  ],
+  [
+   1796749740.8400373,
+   "Playlist de l'utilisateur en lecture — Nakama, Mc Staff – SEM SAÍDA"
+  ],
+  [
+   1796749756.5575197,
+   "« pause » : commande directe, sans le modèle — musique arrêtée"
+  ]
+ ],
+ "notes": [],
+ "options": {
+  "out": [
+   2580,
+   1080
+  ],
+  "captions": true,
+  "check_align": 7,
+  "check_margins": [
+   28,
+   900
+  ],
+  "blur": [],
+  "normalize": true
+ }
+}

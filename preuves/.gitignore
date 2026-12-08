@@ -1,0 +1,9 @@
+# Bruts d'enregistrement : écran non flouté (onglets, Discord) et lourds. Les vidéos montées sont dans videos/.
+outils/_travail/*.mkv
+outils/_travail/*.wav
+# Polices Windows copiées pour le montage (Microsoft, non redistribuables)
+outils/_travail/fonts/
+# Capture d'essai du début (VS Code et la conversation à l'écran) : pas une preuve
+captures/_smoke.png
+# État du fond de scène, réécrit à chaque test
+outils/_travail/backdrop.json

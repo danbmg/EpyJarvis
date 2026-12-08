@@ -1,0 +1,44 @@
+﻿17:21:47 === t05 : Spotify : Web API, enchaînement de plusieurs actions.
+17:22:10 ● REC 05_spotify_et_enchainement
+17:22:11   VOUS (voix) : Ok Jarvis, mets du Stromae.
+17:22:53    [user] mets du Stromae.
+17:22:53    [call] {'name': 'spotify_play', 'arguments': {'query': 'Stromae'}}
+17:22:53    [step] ✗ spotify_play query=Stromae → Spotify a accepté Stromae, mais la lecture n'a pas démarré. Ouvre Spotify et réessaie.
+17:22:53    [call] {'name': 'open_app', 'arguments': {'name': 'Spotify'}}
+17:22:53    [step] ✓ open_app name=Spotify → J'ouvre Spotify.
+17:22:53    [call] {'name': 'spotify_play', 'arguments': {'query': 'Stromae'}}
+17:22:53    [step] ✗ spotify_play query=Stromae → Spotify a accepté Stromae, mais la lecture n'a pas démarré. Ouvre Spotify et réessaie.
+17:22:53    [call] {'name': 'open_app', 'arguments': {'name': 'Spotify'}}
+17:22:53    [step] ✓ open_app name=Spotify → J'ouvre Spotify.
+17:22:53    [call] {'name': 'spotify_play', 'arguments': {'query': 'Stromae'}}
+17:22:53    [step] ✗ spotify_play query=Stromae → Spotify a accepté Stromae, mais la lecture n'a pas démarré. Ouvre Spotify et réessaie.
+17:22:53    [jarvis] J'ouvre Spotify.
+17:22:55   ✔ API Spotify : lecture en cours — Stromae – Alors on danse - Radio Edit
+17:23:01   VOUS (voix) : Ok Jarvis, qu'est-ce qui passe ?
+17:23:10    [user] qu'est-ce qui passe ?
+17:23:10    [step] · aucun outil utilisé
+17:23:10    [jarvis] Stromae - Alors on danse - Radio Edit.
+17:23:13   VOUS (voix) : Ok Jarvis, mets pause, attends 5 secondes et passe à la suivante.
+17:23:31    [user] mets pause, attends 5 secondes et passe à la suivante.
+17:23:31    [call] {'name': 'media', 'arguments': {'command': 'pause'}}
+17:23:31    [step] ✓ media command=pause → C'est en pause.
+17:23:31    [call] {'name': 'wait', 'arguments': {'seconds': 5}}
+17:23:31    [step] ✓ wait seconds=5 → J'ai attendu 5 secondes.
+17:23:31    [call] {'name': 'media', 'arguments': {'command': 'next'}}
+17:23:31    [step] ✓ media command=next → Morceau suivant.
+17:23:31    [jarvis] La lecture a recommencé.
+17:23:33   ✔ Actions enchaînées : media → wait → media
+17:23:33   ✔ Morceau suivant en lecture — Arcane, Stromae, Pomme – Ma Meilleure Ennemie - from the series Arcane League of Legends
+17:23:38   VOUS (clavier) : lance ma playlist phonk
+17:23:47    [call] {'name': 'spotify_play', 'arguments': {'query': 'phonk'}}
+17:23:47    [step] ✓ spotify_play query=phonk → Je lance ta playlist Phonk.
+17:23:47    [jarvis] La playlist « Phonk » est en cours de lecture.
+17:23:49   ✔ Playlist de l'utilisateur en lecture — Mishashi Sensei – JOGO DE SOMBRA
+17:23:56   VOUS (voix) : Ok Jarvis, pause.
+17:24:02    [user] pause.
+17:24:02    [call] {'name': 'media', 'arguments': {'command': 'pause'}}
+17:24:02    [step] ✓ media command=pause → C'est en pause.
+17:24:02    [jarvis] C'est en pause.
+17:24:04   ✔ « pause » : commande directe, sans le modèle — musique arrêtée
+17:24:05 ■ STOP 05_spotify_et_enchainement (115 s)
+17:24:17   → vidéo : C:\delivery\2\EpyJarvis\preuves\videos\05_spotify_et_enchainement.mp4 (décalage son +0.041 s)

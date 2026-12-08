@@ -1,0 +1,34 @@
+﻿17:26:58 === t06 : Google Agenda : lire, créer, conflit, supprimer avec confirmation.
+17:27:02 ● REC 06_google_agenda
+17:27:03   VOUS (voix) : Ok Jarvis, qu'est-ce que j'ai de prévu vendredi ?
+17:27:14    [user] qu'est-ce que j'ai de prévu vendredi ?
+17:27:14    [call] {'name': 'agenda', 'arguments': '(privé)'}
+17:27:14    [step] ✓ agenda → Vendredi 11 décembre, tu n'as rien de prévu.
+17:27:14    [jarvis] Vendredi 11 décembre, tu n'as rien de prévu.
+17:27:14   ✔ Planning lu par l'API Google Calendar
+17:27:14   VOUS (voix) : Ok Jarvis, ajoute une séance de sport vendredi à 18 heures.
+17:27:31    [user] ajoute une séance de sport vendredi à 18h.
+17:27:31    [call] {'name': 'agenda', 'arguments': '(privé)'}
+17:27:31    [step] ✓ agenda → J'ai ajouté « séance de sport » vendredi 11 décembre de 18 h à 19 h dans ton agenda principal.
+17:27:31    [jarvis] J'ai ajouté « séance de sport » vendredi 11 décembre de 18 h à 19 h dans ton agenda principal.
+17:27:31   ✔ Événement créé directement : J'ai ajouté « séance de sport » vendredi 11 décembre de 18 h à 19 h dans ton agenda princi
+17:27:34   VOUS (voix) : Ok Jarvis, ajoute une réunion vendredi à 18 heures.
+17:27:52    [user] ajoute une réunion vendredi à 18h.
+17:27:52    [call] {'name': 'agenda', 'arguments': '(privé)'}
+17:27:52    [jarvis] Vendredi 11 décembre de 18 h à 19 h, tu as déjà « séance de sport » de 18 h à 19 h. Je le mets plutôt de 19 h à 20 h ? | Sinon, dis une autre heure, ou « ajoute-l
+17:27:52   ✔ Conflit détecté : Jarvis propose une autre heure et attend la réponse
+17:27:52   VOUS (voix) : Non.
+17:27:58    [user] Non ?
+17:27:58    [jarvis] D'accord, j'annule.
+17:27:59   VOUS (voix) : Ok Jarvis, supprime la séance de sport de vendredi.
+17:28:13    [user] supprime la séance de sport de vendredi.
+17:28:13    [call] {'name': 'agenda', 'arguments': '(privé)'}
+17:28:13    [jarvis] Je supprime « séance de sport », vendredi 11 décembre de 18 h à 19 h, dans ton agenda principal ?
+17:28:13   ✔ Suppression : l'événement exact est nommé avant confirmation
+17:28:13   VOUS (voix) : Oui.
+17:28:25    [user] Oui.
+17:28:25    [step] ✓ agenda → J'ai supprimé « séance de sport », vendredi 11 décembre de 18 h à 19 h.
+17:28:25    [jarvis] J'ai supprimé « séance de sport », vendredi 11 décembre de 18 h à 19 h.
+17:28:25   ✔ Événement supprimé de Google Agenda
+17:28:29 ■ STOP 06_google_agenda (87 s)
+17:28:39   → vidéo : C:\delivery\2\EpyJarvis\preuves\videos\06_google_agenda.mp4 (décalage son +0.034 s)

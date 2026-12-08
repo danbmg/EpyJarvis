@@ -86,6 +86,22 @@ class Param:
     aliases: dict[str, str] | None = None  # autre façon de dire une valeur de enum (déjà normalisée) -> valeur
 
 
+def _enum_value(value: str, p: Param) -> str | None:
+    """Valeur permise : exacte (sans accents ni majuscules), alias, sinon le seul mot de la valeur qui en est une
+    (« next_track », « passe à la suivante »). Deux mots différents reconnus : ambigu, refusé."""
+    aliases = p.aliases or {}
+    values = {norm(e): e for e in p.enum or []}
+
+    def lookup(word: str) -> str | None:
+        return aliases.get(word) or values.get(word)
+
+    found = lookup(norm(value))
+    if found:
+        return found
+    hits = {lookup(word) for word in re.findall(r"[a-z0-9]+", norm(value).replace("_", " "))} - {None}
+    return hits.pop() if len(hits) == 1 else None
+
+
 @dataclass
 class Tool:
     name: str
@@ -136,8 +152,7 @@ class Tool:
             else:
                 value = str(value).strip()
                 if p.enum and value not in p.enum:
-                    key = norm(value)
-                    value = (p.aliases or {}).get(key) or next((e for e in p.enum if norm(e) == key), None)
+                    value = _enum_value(value, p)
                     if value is None:
                         raise ValueError("{} doit valoir {}".format(name, " ou ".join(p.enum)))
             clean[name] = value

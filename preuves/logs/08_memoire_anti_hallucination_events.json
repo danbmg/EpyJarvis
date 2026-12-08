@@ -1,0 +1,259 @@
+{
+ "video_start": 1796745548.262773,
+ "audio_start": 1796745548.2287362,
+ "started_at": 1796745548.3153253,
+ "stopped_at": 1796745595.8874688,
+ "events": [
+  {
+   "t": 1796745549.1258223,
+   "kind": "inject",
+   "data": {
+    "wav": "ok_jarvis_retiens_que_mon_code_wifi_est_4d3b496d28.wav",
+    "duration": 5.1
+   }
+  },
+  {
+   "t": 1796745551.6094413,
+   "kind": "state",
+   "data": "listening"
+  },
+  {
+   "t": 1796745554.945611,
+   "kind": "user",
+   "data": "retiens que mon code WIFI est 4821."
+  },
+  {
+   "t": 1796745554.9466105,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796745555.9433043,
+   "kind": "step",
+   "data": "✓ remember → C'est noté : code wifi = 4821."
+  },
+  {
+   "t": 1796745558.7712214,
+   "kind": "jarvis",
+   "data": "C'est noté : code wifi = 4821."
+  },
+  {
+   "t": 1796745558.771754,
+   "kind": "state",
+   "data": "speaking"
+  },
+  {
+   "t": 1796745558.771754,
+   "kind": "speak_start",
+   "data": "C'est noté : code wifi = 4821."
+  },
+  {
+   "t": 1796745562.3322897,
+   "kind": "speak_end",
+   "data": null
+  },
+  {
+   "t": 1796745562.3322897,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796745562.3322897,
+   "kind": "state",
+   "data": "idle"
+  },
+  {
+   "t": 1796745564.8503866,
+   "kind": "inject",
+   "data": {
+    "wav": "ok_jarvis_c_est_quoi_mon_code_wifi_2c5d3165d3.wav",
+    "duration": 3.37
+   }
+  },
+  {
+   "t": 1796745567.5316496,
+   "kind": "state",
+   "data": "listening"
+  },
+  {
+   "t": 1796745568.9387603,
+   "kind": "user",
+   "data": "c'est quoi mon code WIFI ?"
+  },
+  {
+   "t": 1796745568.9387603,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796745569.7078214,
+   "kind": "step",
+   "data": "· aucun outil utilisé"
+  },
+  {
+   "t": 1796745569.708349,
+   "kind": "jarvis",
+   "data": "Tu as retenu que ton code WIFI est 4821."
+  },
+  {
+   "t": 1796745569.7088578,
+   "kind": "state",
+   "data": "speaking"
+  },
+  {
+   "t": 1796745569.7088578,
+   "kind": "speak_start",
+   "data": "Tu as retenu que ton code WIFI est 4821."
+  },
+  {
+   "t": 1796745573.8592818,
+   "kind": "speak_end",
+   "data": null
+  },
+  {
+   "t": 1796745573.8602893,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796745573.8602893,
+   "kind": "state",
+   "data": "idle"
+  },
+  {
+   "t": 1796745575.4840941,
+   "kind": "inject",
+   "data": {
+    "wav": "ok_jarvis_comment_je_m_appelle_9435e5ad25.wav",
+    "duration": 3.08
+   }
+  },
+  {
+   "t": 1796745577.9279864,
+   "kind": "state",
+   "data": "listening"
+  },
+  {
+   "t": 1796745579.2445595,
+   "kind": "user",
+   "data": "comment je m'appelle ?"
+  },
+  {
+   "t": 1796745579.2455637,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796745580.057519,
+   "kind": "step",
+   "data": "· aucun outil utilisé"
+  },
+  {
+   "t": 1796745580.058046,
+   "kind": "jarvis",
+   "data": "Tu n'as pas donné ton prénom, je ne le connais pas."
+  },
+  {
+   "t": 1796745580.0585585,
+   "kind": "state",
+   "data": "speaking"
+  },
+  {
+   "t": 1796745580.0585585,
+   "kind": "speak_start",
+   "data": "Tu n'as pas donné ton prénom, je ne le connais pas."
+  },
+  {
+   "t": 1796745583.3749635,
+   "kind": "speak_end",
+   "data": null
+  },
+  {
+   "t": 1796745583.3764682,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796745583.3764682,
+   "kind": "state",
+   "data": "idle"
+  },
+  {
+   "t": 1796745584.9884603,
+   "kind": "inject",
+   "data": {
+    "wav": "ok_jarvis_oublie_mon_code_wifi_e97629c955.wav",
+    "duration": 3.23
+   }
+  },
+  {
+   "t": 1796745587.4498463,
+   "kind": "state",
+   "data": "listening"
+  },
+  {
+   "t": 1796745588.9280734,
+   "kind": "user",
+   "data": "oublie mon code WIFI."
+  },
+  {
+   "t": 1796745588.9280734,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796745589.7893093,
+   "kind": "step",
+   "data": "✓ forget key=code wifi → J'ai oublié « code wifi »."
+  },
+  {
+   "t": 1796745590.9294417,
+   "kind": "jarvis",
+   "data": "J'ai oublié « code wifi »."
+  },
+  {
+   "t": 1796745590.9299598,
+   "kind": "state",
+   "data": "speaking"
+  },
+  {
+   "t": 1796745590.9305048,
+   "kind": "speak_start",
+   "data": "J'ai oublié « code wifi »."
+  },
+  {
+   "t": 1796745593.045693,
+   "kind": "speak_end",
+   "data": null
+  },
+  {
+   "t": 1796745593.045693,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796745593.045693,
+   "kind": "state",
+   "data": "idle"
+  }
+ ],
+ "checks": [
+  [
+   1796745563.8952477,
+   "Outil remember : enregistré dans jarvis_memory.db"
+  ],
+  [
+   1796745575.4675176,
+   "Rappel exact : 4821"
+  ],
+  [
+   1796745584.9533582,
+   "Aucun prénom inventé (aucun prénom en mémoire)"
+  ],
+  [
+   1796745594.6868386,
+   "Outil forget : information effacée"
+  ]
+ ],
+ "notes": []
+}

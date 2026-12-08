@@ -1,0 +1,26 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 2580
+PlayResY: 1080
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Segoe UI,40,&H00FFFFFF,&H00FFFFFF,&HB0170E0A,&HB0170E0A,1,0,0,0,100,100,0,0,3,14,0,7,24,24,22,1
+Style: User,Segoe UI,36,&H00FFD400,&H00FFFFFF,&HC0000000,&HC0000000,1,0,0,0,100,100,0,0,3,12,0,1,28,900,150,1
+Style: Jarvis,Segoe UI,34,&H00F0E6E0,&H00FFFFFF,&HC0000000,&HC0000000,0,0,0,0,100,100,0,0,3,12,0,1,28,900,40,1
+Style: Check,Segoe UI,30,&H0088FF00,&H00FFFFFF,&HC0000000,&HC0000000,1,0,0,0,100,100,0,0,3,10,0,7,28,900,120,1
+Style: Note,Segoe UI,30,&H0000AAFF,&H00FFFFFF,&HC0000000,&HC0000000,1,0,0,0,100,100,0,0,3,12,0,4,28,900,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:41.24,Title,,0,0,0,,01 · Démarrage, « Ok Jarvis », ouvrir et fermer une application
+Dialogue: 1,0:00:13.36,0:00:17.70,User,,0,0,0,,VOUS (voix) : Ouvre la calculatrice.\N{\fs28\c&HC8C8C8&}Whisper a entendu : « Ouvre la calculatrice. »
+Dialogue: 1,0:00:25.95,0:00:30.81,User,,0,0,0,,VOUS (voix) : Ok Jarvis, ferme-la.\N{\fs28\c&HC8C8C8&}Whisper a entendu : « ferme-la. »
+Dialogue: 1,0:00:10.75,0:00:13.87,Jarvis,,0,0,0,,JARVIS : Jarvis Activated.
+Dialogue: 1,0:00:18.00,0:00:21.49,Jarvis,,0,0,0,,JARVIS : La calculatrice est ouverte.
+Dialogue: 1,0:00:31.78,0:00:34.55,Jarvis,,0,0,0,,JARVIS : La calculatrice est fermée.
+Dialogue: 2,0:00:13.34,0:00:41.24,Check,,0,0,120,,✔ Jarvis prêt et à l'écoute 12 s après le lancement
+Dialogue: 2,0:00:23.42,0:00:41.24,Check,,0,0,164,,✔ Fenêtre « Calculatrice » ouverte (outil open_app), réponse en 1.8 s
+Dialogue: 2,0:00:37.04,0:00:41.24,Check,,0,0,208,,✔ Calculatrice fermée : « la » compris grâce à l'historique de conversation
+Dialogue: 2,0:00:37.04,0:00:41.24,Check,,0,0,252,,✔ Aucune autre application fermée

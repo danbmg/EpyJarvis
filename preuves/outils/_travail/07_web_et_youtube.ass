@@ -1,0 +1,33 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 2580
+PlayResY: 1080
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Segoe UI,40,&H00FFFFFF,&H00FFFFFF,&HB0170E0A,&HB0170E0A,1,0,0,0,100,100,0,0,3,14,0,7,24,24,22,1
+Style: User,Segoe UI,36,&H00FFD400,&H00FFFFFF,&H50000000,&H50000000,1,0,0,0,100,100,0,0,3,12,0,1,28,900,150,1
+Style: Jarvis,Segoe UI,34,&H00F0E6E0,&H00FFFFFF,&H50000000,&H50000000,0,0,0,0,100,100,0,0,3,12,0,1,28,900,40,1
+Style: Check,Segoe UI,30,&H0088FF00,&H00FFFFFF,&H50000000,&H50000000,1,0,0,0,100,100,0,0,3,10,0,7,28,900,120,1
+Style: Note,Segoe UI,30,&H0000AAFF,&H00FFFFFF,&H50000000,&H50000000,1,0,0,0,100,100,0,0,3,12,0,4,28,900,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:01:19.85,Title,,0,0,0,,07 · Web et YouTube : météo, vidéo, contrôles
+Dialogue: 1,0:00:00.86,0:00:06.87,User,,0,0,0,,VOUS (voix) : Ok Jarvis, quel temps fera-t-il demain à Nice ?\N{\fs28\c&HC8C8C8&}Whisper a entendu : « quel temps fera-t-il demain à Nice ? »
+Dialogue: 1,0:00:19.98,0:00:25.67,User,,0,0,0,,VOUS (voix) : Ok Jarvis, lance une vidéo de Squeezie.\N{\fs28\c&HC8C8C8&}Whisper a entendu : « lance une vidéo de Squeezie. »
+Dialogue: 1,0:00:42.79,0:00:48.40,User,,0,0,0,,VOUS (voix) : Ok Jarvis, avance de 30 secondes.\N{\fs28\c&HC8C8C8&}Whisper a entendu : « avance de 30 secondes. »
+Dialogue: 1,0:00:58.06,0:01:02.85,User,,0,0,0,,VOUS (voix) : Ok Jarvis, mets pause.\N{\fs28\c&HC8C8C8&}Whisper a entendu : « mets pause. »
+Dialogue: 1,0:01:06.56,0:01:11.81,User,,0,0,0,,VOUS (voix) : Ok Jarvis, ferme cet onglet.\N{\fs28\c&HC8C8C8&}Whisper a entendu : « ferme cet onglet. »
+Dialogue: 1,0:00:08.34,0:00:18.53,Jarvis,,0,0,0,,JARVIS : Demain à Nice, il fera beau avec des températures entre 7 et 14C. L'ensoleillement sera bon, et\Nles prévisions sont très fiables.
+Dialogue: 1,0:00:26.91,0:00:31.22,Jarvis,,0,0,0,,JARVIS : Je lance la vidéo de Squeezie sur YouTube.
+Dialogue: 1,0:00:47.50,0:00:51.02,Jarvis,,0,0,0,,JARVIS : J'avance la vidéo de 30 secondes.
+Dialogue: 1,0:01:01.54,0:01:03.50,Jarvis,,0,0,0,,JARVIS : C'est en pause.
+Dialogue: 1,0:01:10.62,0:01:14.10,Jarvis,,0,0,0,,JARVIS : J'ai fermé l'onglet ouvert dans brave.
+Dialogue: 2,0:00:19.96,0:01:19.85,Check,,0,0,120,,✔ Vraie recherche web : résultats DuckDuckGo lus (outil web_search)
+Dialogue: 2,0:00:19.96,0:01:19.85,Check,,0,0,164,,✔ Réponse chiffrée, tirée des résultats lus
+Dialogue: 2,0:00:32.78,0:01:19.85,Check,,0,0,208,,✔ Vidéo ouverte : QUI AURA L'OBJET PIÉGÉ ? (ft Sylvain, Mastu & Théodort)
+Dialogue: 2,0:00:52.05,0:01:19.85,Check,,0,0,252,,✔ Touche « l » envoyée à l'onglet YouTube (+10 s ×3)
+Dialogue: 2,0:01:04.55,0:01:19.85,Check,,0,0,296,,✔ Pause exécutée (media)
+Dialogue: 2,0:01:16.65,0:01:19.85,Check,,0,0,340,,✔ Onglet YouTube fermé, navigateur toujours ouvert

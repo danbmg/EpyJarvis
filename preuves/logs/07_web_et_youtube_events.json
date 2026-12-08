@@ -1,0 +1,401 @@
+{
+ "video_start": 1796749786.980328,
+ "audio_start": 1796749786.9366024,
+ "started_at": 1796749787.0317106,
+ "stopped_at": 1796749864.8352466,
+ "events": [
+  {
+   "t": 1796749787.8414116,
+   "kind": "inject",
+   "data": {
+    "wav": "ok_jarvis_quel_temps_fera_t_il_demain_ni_fe6c49f057.wav",
+    "duration": 3.84
+   }
+  },
+  {
+   "t": 1796749790.2957613,
+   "kind": "state",
+   "data": "listening"
+  },
+  {
+   "t": 1796749792.3469765,
+   "kind": "user",
+   "data": "quel temps fera-t-il demain à Nice ?"
+  },
+  {
+   "t": 1796749792.3469765,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796749793.2660346,
+   "kind": "call",
+   "data": {
+    "name": "web_search",
+    "arguments": {
+     "query": "temps à Nice demain"
+    }
+   }
+  },
+  {
+   "t": 1796749793.9828396,
+   "kind": "step",
+   "data": "✓ web_search query=temps à Nice demain → Résultats pour « temps à Nice demain » :"
+  },
+  {
+   "t": 1796749795.3223515,
+   "kind": "jarvis",
+   "data": "Demain à Nice, il fera beau avec des températures entre 7 et 14°C. L'ensoleillement sera bon, et les prévisions sont très fiables."
+  },
+  {
+   "t": 1796749795.3223515,
+   "kind": "state",
+   "data": "speaking"
+  },
+  {
+   "t": 1796749795.3228765,
+   "kind": "speak_start",
+   "data": "Demain à Nice, il fera beau avec des températures entre 7 et 14C. L'ensoleillement sera bon, et les prévisions sont très fiables."
+  },
+  {
+   "t": 1796749804.9102385,
+   "kind": "speak_end",
+   "data": null
+  },
+  {
+   "t": 1796749804.9102385,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796749804.9102385,
+   "kind": "state",
+   "data": "idle"
+  },
+  {
+   "t": 1796749806.959354,
+   "kind": "inject",
+   "data": {
+    "wav": "ok_jarvis_lance_une_vid_o_de_squeezie_db26d4fed8.wav",
+    "duration": 3.54
+   }
+  },
+  {
+   "t": 1796749809.4188755,
+   "kind": "state",
+   "data": "listening"
+  },
+  {
+   "t": 1796749811.151769,
+   "kind": "user",
+   "data": "lance une vidéo de Squeezie."
+  },
+  {
+   "t": 1796749811.151769,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796749812.2779312,
+   "kind": "call",
+   "data": {
+    "name": "youtube_play",
+    "arguments": {
+     "query": "Squeezie"
+    }
+   }
+  },
+  {
+   "t": 1796749813.383618,
+   "kind": "step",
+   "data": "✓ youtube_play query=Squeezie → Je lance « QUI AURA L'OBJET PIÉGÉ ? (ft Sylvain, Mastu & Théodort) » sur YouTube."
+  },
+  {
+   "t": 1796749813.890569,
+   "kind": "jarvis",
+   "data": "Je lance la vidéo de Squeezie sur YouTube."
+  },
+  {
+   "t": 1796749813.8910942,
+   "kind": "state",
+   "data": "speaking"
+  },
+  {
+   "t": 1796749813.8916085,
+   "kind": "speak_start",
+   "data": "Je lance la vidéo de Squeezie sur YouTube."
+  },
+  {
+   "t": 1796749817.6011832,
+   "kind": "speak_end",
+   "data": null
+  },
+  {
+   "t": 1796749817.6011832,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796749817.6011832,
+   "kind": "state",
+   "data": "idle"
+  },
+  {
+   "t": 1796749829.7718318,
+   "kind": "inject",
+   "data": {
+    "wav": "ok_jarvis_avance_de_30_secondes_3ed6bef150.wav",
+    "duration": 3.44
+   }
+  },
+  {
+   "t": 1796749832.2227154,
+   "kind": "state",
+   "data": "listening"
+  },
+  {
+   "t": 1796749833.8755465,
+   "kind": "user",
+   "data": "avance de 30 secondes."
+  },
+  {
+   "t": 1796749833.8755465,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796749833.8770535,
+   "kind": "call",
+   "data": {
+    "name": "youtube_control",
+    "arguments": {
+     "action": "forward",
+     "seconds": 30
+    }
+   }
+  },
+  {
+   "t": 1796749834.4811444,
+   "kind": "step",
+   "data": "✓ youtube_control action=forward seconds=30 → J'avance la vidéo de 30 secondes."
+  },
+  {
+   "t": 1796749834.4821503,
+   "kind": "jarvis",
+   "data": "J'avance la vidéo de 30 secondes."
+  },
+  {
+   "t": 1796749834.4826546,
+   "kind": "state",
+   "data": "speaking"
+  },
+  {
+   "t": 1796749834.4826546,
+   "kind": "speak_start",
+   "data": "J'avance la vidéo de 30 secondes."
+  },
+  {
+   "t": 1796749837.4016066,
+   "kind": "speak_end",
+   "data": null
+  },
+  {
+   "t": 1796749837.4026077,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796749837.4026077,
+   "kind": "state",
+   "data": "idle"
+  },
+  {
+   "t": 1796749845.0422325,
+   "kind": "inject",
+   "data": {
+    "wav": "ok_jarvis_mets_pause_ff19d56b60.wav",
+    "duration": 2.62
+   }
+  },
+  {
+   "t": 1796749847.4956384,
+   "kind": "state",
+   "data": "listening"
+  },
+  {
+   "t": 1796749848.3277853,
+   "kind": "user",
+   "data": "mets pause."
+  },
+  {
+   "t": 1796749848.3277853,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796749848.329824,
+   "kind": "call",
+   "data": {
+    "name": "media",
+    "arguments": {
+     "command": "pause"
+    }
+   }
+  },
+  {
+   "t": 1796749848.5154276,
+   "kind": "step",
+   "data": "✓ media command=pause → C'est en pause."
+  },
+  {
+   "t": 1796749848.5154276,
+   "kind": "jarvis",
+   "data": "C'est en pause."
+  },
+  {
+   "t": 1796749848.5154276,
+   "kind": "state",
+   "data": "speaking"
+  },
+  {
+   "t": 1796749848.5164287,
+   "kind": "speak_start",
+   "data": "C'est en pause."
+  },
+  {
+   "t": 1796749849.883176,
+   "kind": "speak_end",
+   "data": null
+  },
+  {
+   "t": 1796749849.883176,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796749849.883176,
+   "kind": "state",
+   "data": "idle"
+  },
+  {
+   "t": 1796749853.5383193,
+   "kind": "inject",
+   "data": {
+    "wav": "ok_jarvis_ferme_cet_onglet_a4620dede7.wav",
+    "duration": 3.04
+   }
+  },
+  {
+   "t": 1796749855.984684,
+   "kind": "state",
+   "data": "listening"
+  },
+  {
+   "t": 1796749857.293531,
+   "kind": "user",
+   "data": "ferme cet onglet."
+  },
+  {
+   "t": 1796749857.293531,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796749857.2950354,
+   "kind": "call",
+   "data": {
+    "name": "close_tab",
+    "arguments": {}
+   }
+  },
+  {
+   "t": 1796749857.5992172,
+   "kind": "step",
+   "data": "✓ close_tab → J'ai fermé l'onglet ouvert dans brave."
+  },
+  {
+   "t": 1796749857.5992172,
+   "kind": "jarvis",
+   "data": "J'ai fermé l'onglet ouvert dans brave."
+  },
+  {
+   "t": 1796749857.5992172,
+   "kind": "state",
+   "data": "speaking"
+  },
+  {
+   "t": 1796749857.6002212,
+   "kind": "speak_start",
+   "data": "J'ai fermé l'onglet ouvert dans brave."
+  },
+  {
+   "t": 1796749860.4839008,
+   "kind": "speak_end",
+   "data": null
+  },
+  {
+   "t": 1796749860.4848971,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796749860.4848971,
+   "kind": "state",
+   "data": "idle"
+  }
+ ],
+ "checks": [
+  [
+   1796749806.944251,
+   "Vraie recherche web : résultats DuckDuckGo lus (outil web_search)"
+  ],
+  [
+   1796749806.944251,
+   "Réponse chiffrée, tirée des résultats lus"
+  ],
+  [
+   1796749819.7570515,
+   "Vidéo ouverte : QUI AURA L'OBJET PIÉGÉ ? (ft Sylvain, Mastu & Théodort)"
+  ],
+  [
+   1796749839.0303648,
+   "Touche « l » envoyée à l'onglet YouTube (+10 s ×3)"
+  ],
+  [
+   1796749851.5269406,
+   "Pause exécutée (media)"
+  ],
+  [
+   1796749863.6343448,
+   "Onglet YouTube fermé, navigateur toujours ouvert"
+  ]
+ ],
+ "notes": [],
+ "options": {
+  "out": [
+   2580,
+   1080
+  ],
+  "captions": true,
+  "check_align": 7,
+  "check_margins": [
+   28,
+   900
+  ],
+  "blur": [
+   [
+    22,
+    112,
+    1760,
+    36
+   ],
+   [
+    22,
+    186,
+    1760,
+    30
+   ]
+  ],
+  "normalize": true
+ }
+}

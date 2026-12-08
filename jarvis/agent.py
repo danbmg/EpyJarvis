@@ -121,6 +121,15 @@ _ORDER = re.compile(r"\b(?:ouvre|lance|mets|met|envoie|ecris|ferme|joue|cherche|
 _ALREADY_ASKED = ("[Message de Jarvis, pas de l'utilisateur] L'utilisateur a déjà demandé cette action : "
                   "fais-la maintenant avec l'outil adapté, sans lui redemander.")
 _APPROVAL_TTL = 180  # secondes : un envoi confirmé puis raté est refait sans redemander pendant ce temps
+_FAILED_STEP = ("[Message de Jarvis, pas de l'utilisateur] Une étape a échoué et n'a rien fait : {}. Ne refais "
+                "pas les étapes qui ont réussi. Refais seulement celle-là, correctement, avec un appel d'outil ; si "
+                "c'est impossible, dis clairement à l'utilisateur ce qui n'a pas été fait.")
+# La réponse reconnaît l'échec (« je n'ai pas pu passer à la suivante », « Spotify est introuvable »).
+_OWNS_UP = re.compile(r"\b(?:pas (?:pu|reussi|trouve|marche|fonctionne|abouti|possible|disponible|ete|su)"
+                      r"|n'(?:a|ai|ont|est|existe) (?:pas|rien|aucun)"
+                      r"|ne (?:peux|peut|parviens|parvient|trouve|marche|fonctionne|vois|sais) pas"
+                      r"|echou\w*|echec|impossible|erreur|introuvable|aucune?|desole\w*|rate\w*|probleme\w*"
+                      r"|malheureusement|refuse\w*|invalide\w*|inconnu\w*)\b")
 _RETRY = ("[Message de Jarvis, pas de l'utilisateur] L'utilisateur signale que ta dernière action n'a pas eu "
           "l'effet voulu. Ne t'excuse pas : refais sa demande précédente autrement, avec l'outil adapté (par "
           "exemple afficher à l'écran plutôt que lister des informations), puis réponds. Si ce n'est pas ce qu'il "
@@ -183,6 +192,10 @@ class _Turn:
     feedback: bool = False    # une remarque (« ok ça marche, merci »), pas une demande d'action
     failed: str = ""          # message du dernier outil en échec
     said: str = ""            # la demande, normalisée
+    batch: int = 0            # numéro du lot d'appels en cours (un lot par réponse du modèle)
+    # Étapes en échec pas encore rattrapées : outil -> (lot, raison). Une réussite dans un lot suivant (le modèle a vu
+    # l'erreur), du même outil ou d'un outil qui agit (autre chemin), les efface.
+    unresolved: dict[str, tuple[int, str]] = field(default_factory=dict)
 
 
 @dataclass
@@ -302,10 +315,21 @@ class Agent:
                     if not turn.acted and (_claims_action(content) or turn.remember):  # après une lecture,
                         # la réponse peut quand même contenir l'information
                         content = _NOT_DONE_REPLY
+                # « J'ai mis pause et passé à la suivante » alors que « suivante » a été refusée : une relance pour
+                # refaire l'étape ratée, puis la réponse dit ce qui a échoué.
+                hides_failure = bool(turn.unresolved) and not turn.feedback and not _owns_up(content)
+                if hides_failure and not turn.nudged:
+                    turn.nudged = True
+                    turn.nudge = [{"role": "assistant", "content": content},
+                                  {"role": "user", "content": _FAILED_STEP.format(_failures(turn))}]
+                    continue
+                if hides_failure:
+                    content = _with_failures(content, turn)
                 return self._finish(content)  # ajoute la réponse finale à l'historique
             # Texte vide : le template Qwen d'Ollama n'affiche les appels que si le texte est vide. Sinon le
             # modèle ne voit plus ses appels passés et se met à les écrire en texte.
             turn.messages.append({"role": "assistant", "content": "", "tool_calls": calls})
+            turn.batch += 1
             reply = self._run_calls(calls)
             if reply:
                 return reply
@@ -322,6 +346,7 @@ class Agent:
         call = {"function": {"name": quick.tool, "arguments": quick.args}}
         log.info("Commande directe : %s %s", quick.tool, quick.args)
         self._turn.messages.append({"role": "assistant", "content": "", "tool_calls": [call]})
+        self._turn.batch += 1
         reply = self._run_calls([call])
         if reply:
             return reply
@@ -334,14 +359,21 @@ class Agent:
             tool = self.toolbox.get(name)
             if tool is None:
                 self.on_event("step", "✗ {} : outil inconnu".format(name))
+                self._fail(name, "outil inconnu")
                 self._tool_result(name, "Outil inconnu : {}.".format(name))
                 continue
+            raw = call["function"].get("arguments")
             try:
-                args = tool.clean_args(_parse_args(call["function"].get("arguments")))
+                args = tool.clean_args(_parse_args(raw))
             except (ValueError, TypeError) as exc:
-                log.info("Outil %s : arguments invalides (%s)", name, exc)
+                # Ce qui a été envoyé est journalisé (sauf outil privé) : sans ça, impossible de savoir après coup
+                # pourquoi « passe à la suivante » a été refusé.
+                received = "(privés)" if tool.private else _private(json.dumps(raw, ensure_ascii=False, default=str))[:200]
+                log.info("Outil %s : arguments invalides (%s) ; reçu : %s", name, exc, received)
                 self.on_event("step", "✗ {} : arguments invalides ({})".format(name, exc))
-                self._tool_result(name, "Arguments invalides : {}.".format(exc))
+                self._fail(name, "arguments invalides")
+                self._tool_result(name, "Arguments invalides : {}.".format(exc) if tool.private else
+                                  "Arguments invalides : {}. Reçu : {}.".format(exc, received))
                 continue
 
             check = tool.guard(**args) if tool.guard else Check(Verdict.ALLOW)
@@ -388,8 +420,13 @@ class Agent:
             log.info("Résultat ÉCHEC : %s", "(privé)" if tool.private else result.message[:200])
             self.on_event("step", "✗ {} → {}".format(tool.name, result.message[:120]))
             self._turn.failed = result.message
+            self._fail(tool.name, result.message)
             self._tool_result(tool.name, "ÉCHEC : " + result.message)
         return result
+
+    def _fail(self, name: str, reason: str) -> None:
+        reason = reason.splitlines()[0].strip().rstrip(".") if reason else "échec"
+        self._turn.unresolved[name] = (self._turn.batch, reason[:120])
 
     def _execute(self, tool: Tool, args: dict[str, Any]) -> None:
         if tool.notice:
@@ -405,8 +442,14 @@ class Agent:
         approval = self._approval
         if approval and approval.tool == tool.name and approval.key == _args_key(args):
             approval.failed = not result.ok and result.retryable  # « envoyé ? pas sûr » ne se refait pas seul
+        turn = self._turn
         if not result.ok:
-            self._turn.failed = result.message
+            turn.failed = result.message
+            self._fail(tool.name, result.message)
+        elif turn.unresolved:  # une étape ratée d'un lot précédent est rattrapée par le même outil, ou par une action
+            acts = tool.acts or not tool.reads
+            turn.unresolved = {name: (batch, reason) for name, (batch, reason) in turn.unresolved.items()
+                               if batch == turn.batch or (name != tool.name and not acts)}
         self._turn.acted |= result.ok
         self._turn.changed |= result.ok and (tool.acts or not tool.reads)
         if result.ok and not tool.reads:
@@ -631,6 +674,29 @@ def _claims_action(content: str) -> bool:
     # Visual Studio Code. » : le modèle écrit l'action au lieu de l'appeler, ou dit à l'utilisateur de la faire
     return _is_ok(content) or ends_with_ok or orders_user or bool(_DONE_CLAIM.search(text)) or (
         bool(_ANNOUNCE.search(text)) and not text.rstrip().endswith("?"))
+
+
+def _owns_up(content: str) -> bool:
+    """La réponse dit ce qui n'a pas marché, ou pose une question (« quel morceau veux-tu ? »). Une offre finale
+    (« Tu veux autre chose ? »), retirée de toute façon, ne compte pas comme question."""
+    text = norm(_drop_offers(content or "")).replace("’", "'")
+    return text.rstrip(" .!»\"").endswith("?") or bool(_OWNS_UP.search(text))
+
+
+def _failures(turn: _Turn) -> str:
+    return "; ".join("{} ({})".format(name, reason) for name, (_, reason) in turn.unresolved.items())
+
+
+def _with_failures(content: str, turn: _Turn) -> str:
+    """Réponse qui tait une étape ratée, même après relance. Si des actions ont réussi (ou si la réponse annonce une
+    action), seuls leurs messages sont gardés : l'annonce du modèle peut dire faite l'étape ratée. Sinon (après une
+    simple lecture), sa réponse reste, suivie de l'échec."""
+    failures = _failures(turn)
+    if turn.spoken or _is_ok(content) or _claims_action(content):
+        done = " ".join(turn.spoken)
+        return "{} Mais une étape a échoué : {}.".format(done, failures) if done else \
+            "Je n'ai pas réussi : {}.".format(failures)
+    return "{} Mais une étape a échoué : {}.".format(content.rstrip(), failures)
 
 
 def _balanced(text: str, start: int) -> str | None:

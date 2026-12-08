@@ -1,0 +1,24 @@
+﻿[Script Info]
+ScriptType: v4.00+
+PlayResX: 2580
+PlayResY: 1080
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Title,Segoe UI,40,&H00FFFFFF,&H00FFFFFF,&HB0170E0A,&HB0170E0A,1,0,0,0,100,100,0,0,3,14,0,7,24,24,22,1
+Style: User,Segoe UI,36,&H00FFD400,&H00FFFFFF,&HC0000000,&HC0000000,1,0,0,0,100,100,0,0,3,12,0,1,28,900,150,1
+Style: Jarvis,Segoe UI,34,&H00F0E6E0,&H00FFFFFF,&HC0000000,&HC0000000,0,0,0,0,100,100,0,0,3,12,0,1,28,900,40,1
+Style: Check,Segoe UI,30,&H0088FF00,&H00FFFFFF,&HC0000000,&HC0000000,1,0,0,0,100,100,0,0,3,10,0,7,28,900,120,1
+Style: Note,Segoe UI,30,&H0000AAFF,&H00FFFFFF,&HC0000000,&HC0000000,1,0,0,0,100,100,0,0,3,12,0,4,28,900,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:45.42,Title,,0,0,0,,01 · Démarrage, « Ok Jarvis », ouvrir et fermer une application
+Dialogue: 1,0:00:14.26,0:00:18.13,User,,0,0,0,,VOUS (voix) : Ouvre Paint.\N{\fs28\c&HC8C8C8&}Whisper a entendu : « Ouvre Payant. »
+Dialogue: 1,0:00:30.18,0:00:35.08,User,,0,0,0,,VOUS (voix) : Ok Jarvis, ferme-le.\N{\fs28\c&HC8C8C8&}Whisper a entendu : « ferme-le. »
+Dialogue: 1,0:00:10.79,0:00:13.82,Jarvis,,0,0,0,,JARVIS : [[ dʒˈaʁvis, aktivˈɛjtɛd. ]]
+Dialogue: 1,0:00:17.70,0:00:25.81,Jarvis,,0,0,0,,JARVIS : Je ne trouve pas l'application « Payant » sur ce PC. Si c'est un site web, open_url l'ouvre\Ndans le navigateur.
+Dialogue: 1,0:00:36.11,0:00:38.72,Jarvis,,0,0,0,,JARVIS : J'ai fermé Discord.
+Dialogue: 2,0:00:13.29,0:00:45.42,Check,,0,0,120,,✔ Jarvis prêt et à l'écoute 12 s après le lancement
+Dialogue: 2,0:00:41.22,0:00:45.42,Check,,0,0,164,,✔ Paint fermé : « le » compris grâce à l'historique de conversation

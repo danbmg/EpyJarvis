@@ -80,9 +80,11 @@ def twitch_watch(channel: str) -> Result:
 def web_search(query: str) -> Result:
     page = fetch("https://html.duckduckgo.com/html/?q=" + urllib.parse.quote_plus(query))
     results = []
-    for block in page.split('class="result__body"')[1:9]:
-        title = re.search(r'class="result__a"[^>]*href="([^"]+)"[^>]*>(.*?)</a>', block, re.S)
-        snippet = re.search(r'class="result__snippet"[^>]*>(.*?)</a>', block, re.S)
+    # Les classes sont cherchées dans la liste de l'attribut : DuckDuckGo écrit maintenant
+    # class="links_main links_deep result__body", et plus class="result__body" seul.
+    for block in re.split(r'class="[^"]*\bresult__body\b[^"]*"', page)[1:9]:
+        title = re.search(r'class="[^"]*\bresult__a\b[^"]*"[^>]*href="([^"]+)"[^>]*>(.*?)</a>', block, re.S)
+        snippet = re.search(r'class="[^"]*\bresult__snippet\b[^"]*"[^>]*>(.*?)</a>', block, re.S)
         if not title:
             continue
         link = title.group(1)

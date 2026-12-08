@@ -1,0 +1,18 @@
+{
+ "video_start": 1796745881.316391,
+ "audio_start": 1796745881.2737885,
+ "started_at": 1796745881.3670535,
+ "stopped_at": 1796745977.9938445,
+ "events": [],
+ "checks": [
+  [
+   1796745976.7926676,
+   "Modèle qwen3:8b : 99.4 % (175/176)"
+  ],
+  [
+   1796745976.7926676,
+   "commandes directes 45 | appels natifs 98.4 % | latence moyenne 507 ms, p95 1050 ms"
+  ]
+ ],
+ "notes": []
+}

@@ -1,0 +1,190 @@
+{
+ "video_start": 1796745105.382469,
+ "audio_start": 1796745105.341486,
+ "started_at": 1796745105.4345322,
+ "stopped_at": 1796745144.627033,
+ "events": [
+  {
+   "t": 1796745108.6608908,
+   "kind": "harness_start",
+   "data": {
+    "events": "C:\\delivery\\2\\EpyJarvis\\preuves\\logs\\events.jsonl"
+   }
+  },
+  {
+   "t": 1796745108.8628633,
+   "kind": "info",
+   "data": "Chargement du modèle qwen3:8b..."
+  },
+  {
+   "t": 1796745116.1315181,
+   "kind": "jarvis",
+   "data": "Jarvis Activated."
+  },
+  {
+   "t": 1796745116.1315181,
+   "kind": "state",
+   "data": "speaking"
+  },
+  {
+   "t": 1796745116.1315181,
+   "kind": "speak_start",
+   "data": "[[ dʒˈaʁvis, aktivˈɛjtɛd. ]]"
+  },
+  {
+   "t": 1796745118.6542494,
+   "kind": "speak_end",
+   "data": null
+  },
+  {
+   "t": 1796745118.6542494,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796745118.6542494,
+   "kind": "jarvis",
+   "data": "Jarvis en ligne. Qu'est-ce que je peux faire pour toi ?"
+  },
+  {
+   "t": 1796745118.6552496,
+   "kind": "state",
+   "data": "idle"
+  },
+  {
+   "t": 1796745118.6552496,
+   "kind": "state",
+   "data": "listening"
+  },
+  {
+   "t": 1796745118.7418077,
+   "kind": "inject",
+   "data": {
+    "wav": "ouvre_la_calculatrice_6304918dfb.wav",
+    "duration": 2.26
+   }
+  },
+  {
+   "t": 1796745121.5873542,
+   "kind": "user",
+   "data": "Ouvre la calculatrice."
+  },
+  {
+   "t": 1796745121.5873542,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796745123.0060024,
+   "kind": "step",
+   "data": "✓ open_app name=calculatrice → J'ouvre la calculatrice."
+  },
+  {
+   "t": 1796745123.3822527,
+   "kind": "jarvis",
+   "data": "La calculatrice est ouverte."
+  },
+  {
+   "t": 1796745123.3827684,
+   "kind": "state",
+   "data": "speaking"
+  },
+  {
+   "t": 1796745123.3827684,
+   "kind": "speak_start",
+   "data": "La calculatrice est ouverte."
+  },
+  {
+   "t": 1796745126.27032,
+   "kind": "speak_end",
+   "data": null
+  },
+  {
+   "t": 1796745126.27032,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796745126.2713244,
+   "kind": "state",
+   "data": "idle"
+  },
+  {
+   "t": 1796745131.3325698,
+   "kind": "inject",
+   "data": {
+    "wav": "ok_jarvis_ferme_la_35bb00cdcc.wav",
+    "duration": 2.67
+   }
+  },
+  {
+   "t": 1796745132.8850691,
+   "kind": "state",
+   "data": "listening"
+  },
+  {
+   "t": 1796745134.6901457,
+   "kind": "user",
+   "data": "ferme-la."
+  },
+  {
+   "t": 1796745134.6901457,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796745136.7902477,
+   "kind": "step",
+   "data": "✓ close_app name=calculatrice → J'ai fermé calculatorapp."
+  },
+  {
+   "t": 1796745137.1625774,
+   "kind": "jarvis",
+   "data": "La calculatrice est fermée."
+  },
+  {
+   "t": 1796745137.1632261,
+   "kind": "state",
+   "data": "speaking"
+  },
+  {
+   "t": 1796745137.1632261,
+   "kind": "speak_start",
+   "data": "La calculatrice est fermée."
+  },
+  {
+   "t": 1796745139.3345194,
+   "kind": "speak_end",
+   "data": null
+  },
+  {
+   "t": 1796745139.3355114,
+   "kind": "state",
+   "data": "thinking"
+  },
+  {
+   "t": 1796745139.3355114,
+   "kind": "state",
+   "data": "idle"
+  }
+ ],
+ "checks": [
+  [
+   1796745118.718105,
+   "Jarvis prêt et à l'écoute 12 s après le lancement"
+  ],
+  [
+   1796745128.806719,
+   "Fenêtre « Calculatrice » ouverte (outil open_app), réponse en 1.8 s"
+  ],
+  [
+   1796745142.4250653,
+   "Calculatrice fermée : « la » compris grâce à l'historique de conversation"
+  ],
+  [
+   1796745142.4260645,
+   "Aucune autre application fermée"
+  ]
+ ],
+ "notes": []
+}
